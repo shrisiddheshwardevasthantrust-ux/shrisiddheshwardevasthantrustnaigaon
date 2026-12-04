@@ -1,0 +1,173 @@
+<!-- Top Maroon Utility Bar -->
+<div class="top-utility-bar">
+  <div
+    class="container-xl d-flex flex-wrap justify-content-between align-items-center py-1 px-3"
+  >
+    <div class="d-flex align-items-center gap-2">
+      <!-- Om Circle Badge -->
+      <span class="om-badge">ॐ</span>
+      <span class="font-marathi blessing-text"
+        >|| श्री सिद्धेश्वर प्रसन्न ||</span
+      >
+    </div>
+
+    <div class="d-flex align-items-center gap-3 gap-md-4 top-meta">
+      <span class="d-none d-sm-inline-flex align-items-center gap-1">
+        <i class="bi bi-calendar3 text-gold"></i>
+        <span>Today: 25 Nov 2026</span>
+      </span>
+      <span class="d-none d-md-inline-flex align-items-center gap-1">
+        <i class="bi bi-geo-alt-fill text-gold"></i>
+        <span>Naygaon, Maharashtra</span>
+      </span>
+      <div class="d-flex align-items-center gap-2 social-top">
+        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main White Navigation Bar -->
+<nav class="navbar navbar-expand-lg main-navbar sticky-top">
+  <div class="container-xl px-3">
+    <!-- Brand Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="temple-logo-emblem">
+        <!-- Custom SVG Temple Silhouette Logo -->
+        <svg
+          viewBox="0 0 120 68"
+          width="66"
+          height="38"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="templeGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f5821f" />
+              <stop offset="100%" stop-color="#8c1919" />
+            </linearGradient>
+          </defs>
+          <!-- Center Shikhara -->
+          <path d="M58 4L60 0L62 4V11H58V4Z" fill="#f5821f" />
+          <path
+            d="M46 34C48 22 54 14 60 11C66 14 72 22 74 34H46Z"
+            fill="url(#templeGrad)"
+          />
+          <!-- Side Domes -->
+          <path
+            d="M26 42C28 33 32 28 36 26C40 28 44 33 46 42H26Z"
+            fill="url(#templeGrad)"
+          />
+          <path
+            d="M74 42C76 33 80 28 84 26C88 28 92 33 94 42H74Z"
+            fill="url(#templeGrad)"
+          />
+          <!-- Temple Base & Steps -->
+          <rect x="20" y="42" width="80" height="14" rx="1" fill="#7a1414" />
+          <rect x="14" y="56" width="92" height="5" rx="1" fill="#f5821f" />
+          <rect x="8" y="61" width="104" height="5" rx="1" fill="#7a1414" />
+          <!-- Sanctum Arch -->
+          <path
+            d="M54 56V47C54 44 57 42 60 42C63 42 66 44 66 47V56H54Z"
+            fill="#fcf6ec"
+          />
+        </svg>
+      </div>
+      <div class="brand-text-wrap">
+        <div class="brand-title font-serif">Shri Siddheshwar</div>
+        <div class="brand-subtitle font-serif">Devsthan Trust, Naygaon</div>
+      </div>
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#trustNavbar"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links & Language Switcher -->
+    <div class="collapse navbar-collapse" id="trustNavbar">
+      <ul
+        class="navbar-nav mx-auto align-items-lg-center gap-lg-1 my-2 my-lg-0"
+      >
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            [routerLinkActiveOptions]="{ exact: true }"
+            routerLink="/"
+            routerLinkActive="active-pill"
+            >{{ lang === "en" ? "Home" : "मुख्यपृष्ठ" }}</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/about-us"
+            routerLinkActive="active-pill"
+            data-bs-toggle="dropdown"
+          >
+            {{ lang === "en" ? "About Us" : "आमच्याबद्दल" }}
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/temple-history"
+            routerLinkActive="active-pill"
+            data-bs-toggle="dropdown"
+          >
+            {{ lang === "en" ? "Temple History" : "मंदिर" }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#festivals" data-bs-toggle="dropdown">
+            {{ lang === "en" ? "Events" : "उत्सव" }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">
+            {{ lang === "en" ? "Gallery" : "छायाचित्रे" }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#donations">{{
+            lang === "en" ? "Donations" : "देणगी"
+          }}</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">{{
+            lang === "en" ? "Contact Us" : "संपर्क"
+          }}</a>
+        </li>
+      </ul>
+
+      <!-- Saffron Language Pill -->
+      <div class="lang-pill-switch">
+        <button
+          type="button"
+          class="lang-btn font-marathi"
+          [class.selected]="lang === 'mr'"
+          (click)="setLanguage('mr')"
+        >
+          मराठी
+        </button>
+        <span class="lang-divider">|</span>
+        <button
+          type="button"
+          class="lang-btn"
+          [class.selected]="lang === 'en'"
+          (click)="setLanguage('en')"
+        >
+          English
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>

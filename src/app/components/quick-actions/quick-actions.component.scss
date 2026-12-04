@@ -1,0 +1,55 @@
+@use '../../../styles/variables' as *;
+
+.quick-strip-card {
+  background-color: $cream-card;
+  border: 1px solid $cream-border;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(94, 13, 13, 0.06);
+  overflow: hidden;
+
+  .strip-divider {
+    @media (min-width: 992px) {
+      border-right: 1px solid $cream-border;
+    }
+    @media (max-width: 991px) {
+      border-bottom: 1px solid $cream-border;
+    }
+  }
+
+  .quick-action-item {
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: rgba(245, 130, 31, 0.08);
+    }
+
+    .icon-circle {
+      width: 50px;
+      height: 50px;
+      min-width: 50px;
+      border-radius: 50%;
+      background-color: #eed8ba;
+      color: $maroon-primary;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+    }
+
+    .action-title {
+      font-family: $font-serif;
+      font-weight: 700;
+      color: $maroon-primary;
+      font-size: 0.98rem;
+    }
+
+    .action-sub {
+      color: $saffron-primary;
+      font-weight: 600;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+    }
+  }
+}

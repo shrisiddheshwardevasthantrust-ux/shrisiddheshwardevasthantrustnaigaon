@@ -1,0 +1,176 @@
+@use "styles/variables" as *;
+
+:root {
+  --maroon-dark: #{$maroon-dark};
+  --maroon-primary: #{$maroon-primary};
+  --saffron-primary: #{$saffron-primary};
+  --gold-accent: #{$gold-accent};
+  --cream-bg: #{$cream-bg};
+  --cream-card: #{$cream-card};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-sans;
+  background-color: $cream-bg;
+  color: $text-dark;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: $font-serif;
+}
+
+.font-marathi {
+  font-family: $font-marathi;
+}
+
+// Reusable Buttons matching design
+.btn-saffron-pill {
+  background: $saffron-gradient;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: none;
+  border-radius: 50px;
+  padding: 0.55rem 1.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 12px rgba(243, 112, 33, 0.35);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  text-decoration: none;
+
+  &:hover {
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(243, 112, 33, 0.45);
+  }
+}
+
+.btn-maroon-pill {
+  background-color: $maroon-primary;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.82rem;
+  border: none;
+  border-radius: 50px;
+  padding: 0.48rem 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+  text-decoration: none;
+
+  &:hover {
+    background-color: $maroon-dark;
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
+}
+
+.btn-maroon-pill-sm {
+  @extend .btn-maroon-pill;
+  font-size: 0.72rem;
+  padding: 0.32rem 0.85rem;
+}
+
+.btn-gold-pill {
+  background-color: $gold-pill;
+  color: $maroon-dark;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 50px;
+  padding: 0.45rem 1.15rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+  text-decoration: none;
+
+  &:hover {
+    background-color: $gold-pill-hover;
+    color: $maroon-dark;
+    transform: translateY(-1px);
+  }
+}
+
+app-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+// Ornamental Section Divider with horizontal gold lines
+.section-heading-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  position: relative;
+
+  &::before,
+  &::after {
+    content: "";
+    height: 1.5px;
+    width: 110px;
+    background: linear-gradient(90deg, transparent, $gold-border, transparent);
+
+    @media (max-width: 576px) {
+      width: 40px;
+    }
+  }
+
+  .marathi-title {
+    font-family: $font-marathi;
+    font-weight: 700;
+    color: $maroon-primary;
+    font-size: 1.45rem;
+  }
+
+  .pipe-sep {
+    color: $gold-accent;
+    font-weight: 300;
+    margin: 0 0.5rem;
+  }
+
+  .english-title {
+    font-family: $font-serif;
+    font-weight: 700;
+    color: $maroon-primary;
+    font-size: 1.45rem;
+  }
+}
+
+.section-header {
+  background-image: url("/images/temple-history.png");
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 2rem;
+  text-align: left;
+}
+// .scroll-banner {
+//   background-image: url("/images/scroll-bg.png");
+//   background-size: cover;
+//   background-position: center;
+//   padding: 4rem 2rem;
+//   text-align: left;
+// }
+
+.text-gold-light {
+  color: #f6ce84;
+}
+.text-maroon {
+  color: $maroon-primary;
+}

@@ -1,0 +1,65 @@
+@use '../../../styles/variables' as *;
+
+.about-section {
+  overflow: hidden;
+
+  .om-watermark {
+    position: absolute;
+    right: 3%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 9.5rem;
+    color: rgba(245, 130, 31, 0.14);
+    font-weight: 700;
+    pointer-events: none;
+    user-select: none;
+    border: 3px solid rgba(245, 130, 31, 0.1);
+    border-radius: 50%;
+    width: 210px;
+    height: 210px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-img-frame {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 2px solid $cream-border;
+    box-shadow: 0 10px 26px rgba(44, 24, 16, 0.12);
+
+    img {
+      height: 245px;
+      object-fit: cover;
+    }
+  }
+
+  .eyebrow-line {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: $saffron-primary;
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.8px;
+
+    &::after {
+      content: '';
+      width: 90px;
+      height: 1.5px;
+      background-color: $gold-border;
+    }
+  }
+
+  .about-heading {
+    color: $maroon-primary;
+    font-weight: 700;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+  }
+
+  .about-body {
+    color: $text-muted-brown;
+    font-size: 0.94rem;
+    line-height: 1.68;
+    max-width: 620px;
+  }
+}

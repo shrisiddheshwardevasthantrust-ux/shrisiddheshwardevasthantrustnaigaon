@@ -1,0 +1,73 @@
+<section class="hero-section">
+  <!-- Background Temple Image + Shivalinga Right Vignette -->
+  <div class="hero-bg-layer"></div>
+  <div class="hero-gradient-overlay"></div>
+
+  <div class="container-xl position-relative z-2 px-3 py-5">
+    <div class="row align-items-center min-vh-hero">
+      <div class="col-lg-7 col-md-9 text-white hero-content">
+        <p class="hero-blessing font-marathi mb-2">
+          || श्री सिद्धेश्वर प्रसन्न ||
+        </p>
+
+        <h1 class="hero-title font-serif mb-3">
+          {{ lang === "en" ? "Shri Siddheshwar" : "श्री सिद्धेश्वर" }}<br />
+          {{
+            lang === "en"
+              ? "Devsthan Trust, Naygaon"
+              : "देवस्थान ट्रस्ट, नायगाव"
+          }}
+        </h1>
+
+        <div class="hero-tagline font-serif mb-3">
+          <span>{{ lang === "en" ? "Faith" : "श्रद्धा" }}</span>
+          <span class="dot">•</span>
+          <span>{{ lang === "en" ? "Tradition" : "परंपरा" }}</span>
+          <span class="dot">•</span>
+          <span>{{ lang === "en" ? "Service" : "सेवा" }}</span>
+        </div>
+
+        <!-- Gold Ornamental Line with Center Om -->
+        <div class="hero-om-divider mb-3">
+          <span class="line-left"></span>
+          <span class="om-symbol">ॐ</span>
+          <span class="line-right"></span>
+        </div>
+
+        <p class="hero-desc mb-4">
+          {{
+            lang === "en"
+              ? "A place of devotion, spirituality and community service, dedicated to the divine blessings of Shri Siddheshwar."
+              : "श्री सिद्धेश्वरांच्या दिव्य आशीर्वादाला समर्पित भक्ती, अध्यात्म आणि समाजसेवेचे पवित्र स्थान."
+          }}
+        </p>
+
+        <a href="#about" class="btn-saffron-pill">
+          <span>{{ lang === "en" ? "Know More" : "अधिक जाणून घ्या" }}</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Right Side Framed Divine Shivalinga Sanctum Highlight
+      <div class="col-lg-5 d-none d-lg-flex justify-content-end">
+        <div class="shivalinga-glow-card">
+          <img
+            src="https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?auto=format&fit=crop&w=700&q=85"
+            alt="Shri Siddheshwar Shivalinga"
+            class="img-fluid"
+          />
+        </div>
+      </div> -->
+    </div>
+  </div>
+
+  <!-- Wavy Cream SVG Curve Divider at Bottom -->
+  <div class="hero-wave-bottom">
+    <svg viewBox="0 0 1440 85" preserveAspectRatio="none">
+      <path
+        d="M0,45 C320,95 620,5 960,45 C1200,72 1350,55 1440,35 L1440,85 L0,85 Z"
+        fill="#fcf6ec"
+      />
+    </svg>
+  </div>
+</section>

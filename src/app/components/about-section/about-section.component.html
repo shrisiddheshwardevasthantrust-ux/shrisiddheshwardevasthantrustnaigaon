@@ -1,0 +1,45 @@
+<section id="about" class="about-section position-relative py-4 py-md-5">
+  <!-- Subtle Right Side Om & Temple Watermark -->
+  <div class="om-watermark d-none d-md-flex" aria-hidden="true">ॐ</div>
+
+  <div class="container-xl position-relative z-2 px-3">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-5">
+        <div class="about-img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=900&q=85"
+            alt="Shri Siddheshwar Temple Naygaon"
+            class="img-fluid w-100"
+          />
+        </div>
+      </div>
+
+      <div class="col-lg-7 ps-lg-4">
+        <div class="eyebrow-line mb-2">
+          <span>{{ lang === 'en' ? 'ABOUT OUR TRUST' : 'आमच्या ट्रस्टबद्दल' }}</span>
+        </div>
+
+        <h2 class="about-heading font-serif mb-3">
+          {{
+            lang === 'en'
+              ? 'Shri Siddheshwar Devsthan Trust, Naygaon'
+              : 'श्री सिद्धेश्वर देवस्थान ट्रस्ट, नायगाव'
+          }}
+        </h2>
+
+        <p class="about-body mb-4">
+          {{
+            lang === 'en'
+              ? 'Shri Siddheshwar Devsthan Trust, Naygaon is committed to preserving the rich spiritual heritage, promoting religious and cultural values, and serving the society through various devotional and social initiatives.'
+              : 'श्री सिद्धेश्वर देवस्थान ट्रस्ट, नायगाव हे समृद्ध आध्यात्मिक वारसा जतन करण्यासाठी, धार्मिक आणि सांस्कृतिक मूल्यांचा प्रसार करण्यासाठी आणि विविध भक्ती व सामाजिक उपक्रमांद्वारे समाजसेवा करण्यासाठी कटिबद्ध आहे.'
+          }}
+        </p>
+
+        <a href="#temple-features" class="btn-maroon-pill">
+          <span>{{ lang === 'en' ? 'Read More' : 'अधिक वाचा' }}</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

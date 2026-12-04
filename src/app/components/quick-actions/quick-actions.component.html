@@ -1,0 +1,41 @@
+<section class="quick-actions-wrapper py-3">
+  <div class="container-xl px-3">
+    <div class="quick-strip-card">
+      <div class="row g-0">
+        @for (item of actions; track item.id; let last = $last) {
+          <div class="col-12 col-sm-6 col-lg-3" [class.strip-divider]="!last">
+            <a [href]="item.link" class="quick-action-item d-flex align-items-center gap-3 px-4 py-3">
+              <div class="icon-circle">
+                @switch (item.icon) {
+                  @case ('temple') {
+                    <i class="bi bi-bank2"></i>
+                  }
+                  @case ('calendar') {
+                    <i class="bi bi-calendar2-week-fill"></i>
+                  }
+                  @case ('donation') {
+                    <i class="bi bi-heart-fill"></i>
+                  }
+                  @case ('gallery') {
+                    <i class="bi bi-image-fill"></i>
+                  }
+                }
+              </div>
+              <div>
+                <h6 class="action-title mb-0">
+                  {{ lang === 'en' ? item.titleEn : item.titleMr }}
+                </h6>
+                <span class="action-sub">
+                  {{ lang === 'en' ? item.subtitleEn : item.subtitleMr }}
+                  @if (item.hasArrow) {
+                    <i class="bi bi-arrow-right ms-1"></i>
+                  }
+                </span>
+              </div>
+            </a>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

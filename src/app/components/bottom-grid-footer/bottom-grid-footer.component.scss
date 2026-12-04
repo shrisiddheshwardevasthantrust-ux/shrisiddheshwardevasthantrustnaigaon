@@ -1,0 +1,128 @@
+@use '../../../styles/variables' as *;
+
+.text-maroon {
+  color: $maroon-primary;
+}
+
+.text-muted-brown {
+  color: $text-muted-brown;
+}
+
+.info-cream-card {
+  background-color: $cream-card;
+  border: 1px solid $cream-border;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(44, 24, 16, 0.05);
+
+  .card-maroon-icon {
+    color: $maroon-primary;
+    font-size: 1.85rem;
+    line-height: 1;
+    margin-top: 2px;
+  }
+
+  .bank-table {
+    font-size: 0.76rem;
+
+    td {
+      padding: 1px 4px 1px 0;
+      background: transparent;
+    }
+
+    .label-col {
+      color: $text-muted-brown;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .val-col {
+      color: $maroon-primary;
+      font-weight: 700;
+    }
+  }
+
+  .map-link {
+    color: $saffron-primary;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .mini-map-box {
+    width: 145px;
+    height: 98px;
+    min-width: 145px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e8f1e4 0%, #f5efe2 55%, #dce8f2 100%);
+    border: 1px solid $cream-border;
+    position: relative;
+    overflow: hidden;
+
+    .map-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(180, 165, 140, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(180, 165, 140, 0.25) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    .map-pin-red {
+      position: relative;
+      z-index: 2;
+      color: #c92a2a;
+      font-size: 1.85rem;
+      filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25));
+    }
+  }
+}
+
+.trust-footer {
+  background-color: $maroon-primary;
+
+  .footer-wave-top {
+    position: absolute;
+    top: -36px;
+    left: 0;
+    width: 100%;
+    height: 38px;
+    pointer-events: none;
+
+    svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  }
+
+  .footer-main {
+    background: linear-gradient(180deg, $maroon-primary 0%, $maroon-dark 100%);
+  }
+
+  .footer-bottom-bar {
+    background-color: #4a0808;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .footer-socials a {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: $maroon-dark;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}

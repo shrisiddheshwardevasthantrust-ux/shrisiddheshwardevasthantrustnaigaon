@@ -1,0 +1,1 @@
+Add the image files listed in README.md to this folder. Use WebP/JPG, ideally 1600px wide for hero and 900px wide for content images.

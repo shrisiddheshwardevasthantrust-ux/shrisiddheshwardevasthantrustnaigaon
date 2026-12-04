@@ -1,0 +1,133 @@
+@use '../../../styles/variables' as *;
+
+.top-utility-bar {
+  background-color: $maroon-dark;
+  color: #f8ede3;
+  font-size: 0.78rem;
+  border-bottom: 1px solid rgba(229, 184, 105, 0.25);
+
+  .om-badge {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5821f, #d96b14);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .blessing-text {
+    color: #f7d694;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .text-gold {
+    color: #f59e42;
+  }
+
+  .social-top a {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: $maroon-dark;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.72rem;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+.main-navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 14px rgba(44, 24, 16, 0.08);
+  padding: 0.55rem 0;
+
+  .brand-title {
+    color: $maroon-primary;
+    font-weight: 800;
+    font-size: 1.25rem;
+    line-height: 1.1;
+  }
+
+  .brand-subtitle {
+    color: $maroon-primary;
+    font-weight: 700;
+    font-size: 0.88rem;
+    line-height: 1.15;
+  }
+
+  .nav-link {
+    color: $maroon-dark;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.42rem 0.82rem;
+    border-radius: 50px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      color: $saffron-primary;
+    }
+
+    &.active-pill {
+      background-color: $maroon-primary;
+      color: #ffffff !important;
+      padding: 0.42rem 1.15rem;
+    }
+  }
+
+  .dropdown-menu {
+    border: 1px solid $cream-border;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(44, 24, 16, 0.1);
+    font-size: 0.85rem;
+
+    .dropdown-item:hover {
+      background-color: $cream-card;
+      color: $maroon-primary;
+    }
+  }
+
+  .lang-pill-switch {
+    background: $saffron-gradient;
+    border-radius: 50px;
+    padding: 0.35rem 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    box-shadow: 0 3px 10px rgba(243, 112, 33, 0.25);
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0;
+      cursor: pointer;
+
+      &.selected {
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+    }
+
+    .lang-divider {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.8rem;
+    }
+  }
+}

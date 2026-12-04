@@ -1,0 +1,10 @@
+<div class="temple-page-shell">
+  <app-header [lang]="currentLang()" (langChange)="onLanguageChange($event)">
+  </app-header>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+
+  <app-bottom-grid-footer [lang]="currentLang()"></app-bottom-grid-footer>
+</div>

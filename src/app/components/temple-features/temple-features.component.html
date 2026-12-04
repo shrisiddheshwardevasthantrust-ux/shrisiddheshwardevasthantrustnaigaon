@@ -1,0 +1,86 @@
+<section id="temple-features" class="py-3">
+  <div class="container-xl px-3">
+    <div class="row g-3 align-items-stretch">
+      <!-- Card 1: Dark Maroon Temple History & Significance -->
+      <div class="col-lg-5">
+        <div
+          class="history-maroon-card h-100 p-4 d-flex flex-column justify-content-between position-relative overflow-hidden"
+        >
+          <div class="position-relative z-2">
+            <h3 class="font-marathi text-gold-light fw-bold mb-1 fs-4">
+              मंदिराचा इतिहास
+            </h3>
+            <h4 class="font-serif text-white fw-bold mb-3 fs-5">
+              Temple History & Significance
+            </h4>
+            <p class="text-cream-soft small mb-4" style="max-width: 240px">
+              A divine abode with centuries of spiritual legacy ...
+            </p>
+          </div>
+
+          <div class="position-relative z-2">
+            <a routerLink="/temple-history" class="btn-gold-pill">
+              <span>{{ lang === "en" ? "Know More" : "अधिक माहिती" }}</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Center Shivalinga Idol Photo -->
+      <div class="col-lg-3">
+        <div class="center-shrine-card h-100">
+          <img
+            src="https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?auto=format&fit=crop&w=650&q=85"
+            alt="Shri Siddheshwar Sanctum"
+            class="img-fluid w-100 h-100"
+          />
+        </div>
+      </div>
+
+      <!-- Card 3: Daily Pooja & Darshan Timings -->
+      <div id="timings" class="col-lg-4">
+        <div
+          class="timings-cream-card h-100 p-4 d-flex flex-column justify-content-between position-relative overflow-hidden"
+        >
+          <div class="position-relative z-2">
+            <h3 class="font-marathi text-maroon fw-bold mb-1 fs-4">
+              दैनिक पूजा व दर्शन वेळा
+            </h3>
+            <h4 class="font-serif text-maroon fw-bold mb-3 fs-6">
+              Daily Pooja & Darshan Timings
+            </h4>
+
+            <ul class="list-unstyled timings-list mb-4">
+              <li class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-clock text-maroon"></i>
+                <span><strong>Morning Aarti</strong> : 6:00 AM</span>
+              </li>
+              <li class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-clock text-maroon"></i>
+                <span><strong>Abhishek</strong> : 8:00 AM</span>
+              </li>
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-clock text-maroon"></i>
+                <span><strong>Evening Aarti</strong> : 7:00 PM</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="position-relative z-2">
+            <a href="#" class="btn-gold-pill">
+              <span>{{ lang === "en" ? "View Details" : "तपशील पहा" }}</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Decorative Glowing Diya Illustration on Bottom Right -->
+          <div class="diya-glow-badge" aria-hidden="true">
+            <div class="flame"></div>
+            <div class="lamp-bowl"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
