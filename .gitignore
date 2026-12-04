@@ -17,28 +17,3 @@
 /connect.lock
 /coverage/*
 npm-debug.log
-
-# e2e
-/e2e/*.js
-/e2e/*.map
-
-# Playwright CLI working directory
-/.playwright-cli/
-
-*.lock
-/src/environments/environment.ts
-/src/environments/environment.prod.ts
-/dist/
-
-/../.DS_Store
-/src/app/.DS_Store
-/src/app/ui-kit/.DS_Store
-
-.cache
-
-# Sentry Config File
-.sentryclirc
-
-# Docs
-/docs/*
-!/docs/adr
