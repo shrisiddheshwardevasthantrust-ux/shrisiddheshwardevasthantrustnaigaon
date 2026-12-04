@@ -9,12 +9,12 @@
   .hero-bg-layer {
     position: absolute;
     inset: 0;
-    background-image: url("/images/temple-hero.png");
+    background-image: url("../../../assets/images/temple-hero.png");
     background-size: cover;
     background-position: center 35%;
     z-index: 0;
     @media (max-width: 768px) {
-      background-image: url("/images/mobile-temple-hero.png");
+      background-image: url("../../../assets/images/mobile-temple-hero.png");
       background-position: right 35%;
     }
   }
