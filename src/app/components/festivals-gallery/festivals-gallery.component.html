@@ -2,18 +2,18 @@
 <section id="festivals" class="py-4">
   <div class="container-xl px-3">
     <!-- Section Title Row -->
-    <div class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2">
+    <div
+      class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2"
+    >
       <div class="flex-grow-1 d-flex justify-content-center">
         <div class="section-heading-ornament">
           <div>
             <span class="marathi-title">उत्सव आणि सोहळे</span>
-            <span class="pipe-sep">|</span>
-            <span class="english-title">Festivals & Celebrations</span>
           </div>
         </div>
       </div>
       <a href="#" class="btn-maroon-pill">
-        <span>{{ lang === 'en' ? 'View All Events' : 'सर्व उत्सव पहा' }}</span>
+        <span>{{ lang === "en" ? "View All Events" : "सर्व उत्सव पहा" }}</span>
         <i class="bi bi-arrow-right"></i>
       </a>
     </div>
@@ -27,13 +27,19 @@
             <div class="p-3 d-flex align-items-center gap-3 flex-grow-1">
               <div class="date-maroon-box text-center">
                 <div class="day">{{ event.day }}</div>
-                <div class="month-yr">{{ event.month }}<br />{{ event.year }}</div>
+                <div class="month-yr">
+                  {{ event.month }}<br />{{ event.year }}
+                </div>
               </div>
               <div>
-                <h5 class="font-marathi text-maroon fw-bold mb-1 fs-6">{{ event.titleMr }}</h5>
-                <p class="text-dark fw-semibold small mb-2">{{ event.titleEn }}</p>
+                <h5 class="font-marathi text-maroon fw-bold mb-1 fs-6">
+                  {{ event.titleMr }}
+                </h5>
+                <p class="text-dark fw-semibold small mb-2">
+                  {{ event.titleEn }}
+                </p>
                 <a href="#" class="learn-more-link">
-                  {{ lang === 'en' ? 'Learn More' : 'अधिक माहिती' }}
+                  {{ lang === "en" ? "Learn More" : "अधिक माहिती" }}
                   <i class="bi bi-arrow-right ms-1"></i>
                 </a>
               </div>
@@ -53,18 +59,20 @@
 <!-- Photo Gallery Section -->
 <section id="gallery" class="py-4">
   <div class="container-xl px-3">
-    <div class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2">
+    <div
+      class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2"
+    >
       <div class="flex-grow-1 d-flex justify-content-center">
         <div class="section-heading-ornament">
           <div>
             <span class="marathi-title">छायाचित्र संग्रह</span>
-            <span class="pipe-sep">|</span>
-            <span class="english-title">Photo Gallery</span>
           </div>
         </div>
       </div>
-      <a href="#" class="btn-maroon-pill">
-        <span>{{ lang === 'en' ? 'View All Gallery' : 'सर्व छायाचित्रे पहा' }}</span>
+      <a routerLink="/gallery" class="btn-maroon-pill">
+        <span>{{
+          lang === "en" ? "View All Gallery" : "सर्व छायाचित्रे पहा"
+        }}</span>
         <i class="bi bi-arrow-right"></i>
       </a>
     </div>
@@ -72,11 +80,17 @@
     <!-- 5 Photo Tiles Strip -->
     <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-3">
       @for (photo of photos; track photo.id) {
-        <div class="col">
-          <div class="gallery-tile">
-            <img [src]="photo.imageUrl" [alt]="photo.title" class="img-fluid w-100" />
+        @if ($index < 10) {
+          <div class="col">
+            <div class="gallery-tile">
+              <img
+                [src]="photo.imageUrl"
+                [alt]="photo.title"
+                class="img-fluid w-100"
+              />
+            </div>
           </div>
-        </div>
+        }
       }
     </div>
   </div>

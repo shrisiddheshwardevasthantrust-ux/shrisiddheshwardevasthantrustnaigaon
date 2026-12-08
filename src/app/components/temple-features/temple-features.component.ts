@@ -11,5 +11,5 @@ import { RouterLink } from '@angular/router';
   styleUrl: './temple-features.component.scss'
 })
 export class TempleFeaturesComponent {
-  @Input() lang: 'en' | 'mr' = 'en';
+  @Input() lang: 'en' | 'mr' = 'mr';
 }

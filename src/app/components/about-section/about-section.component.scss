@@ -1,4 +1,4 @@
-@use '../../../styles/variables' as *;
+@use "../../../styles/variables" as *;
 
 .about-section {
   overflow: hidden;
@@ -30,6 +30,7 @@
     img {
       height: 245px;
       object-fit: cover;
+      object-position: center;
     }
   }
 
@@ -43,7 +44,7 @@
     letter-spacing: 0.8px;
 
     &::after {
-      content: '';
+      content: "";
       width: 90px;
       height: 1.5px;
       background-color: $gold-border;

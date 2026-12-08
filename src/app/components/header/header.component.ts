@@ -10,7 +10,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './header.component.scss'
 })
 export class HeaderComponent {
-  @Input() lang: 'en' | 'mr' = 'en';
+  @Input() lang: 'en' | 'mr' = 'mr';
   @Output() langChange = new EventEmitter<'en' | 'mr'>();
 
   setLanguage(selected: 'en' | 'mr'): void {

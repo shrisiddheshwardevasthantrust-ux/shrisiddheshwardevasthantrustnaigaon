@@ -9,5 +9,5 @@ import { CommonModule } from '@angular/common';
   styleUrl: './bottom-grid-footer.component.scss'
 })
 export class BottomGridFooterComponent {
-  @Input() lang: 'en' | 'mr' = 'en';
+  @Input() lang: 'en' | 'mr' = 'mr';
 }

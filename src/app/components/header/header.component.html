@@ -127,19 +127,34 @@
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#festivals" data-bs-toggle="dropdown">
+          <a
+            class="nav-link"
+            routerLink="/events"
+            routerLinkActive="active-pill"
+            data-bs-toggle="dropdown"
+          >
             {{ lang === "en" ? "Events" : "उत्सव" }}
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#gallery">
+          <a
+            class="nav-link"
+            routerLink="/gallery"
+            routerLinkActive="active-pill"
+            data-bs-toggle="dropdown"
+          >
             {{ lang === "en" ? "Gallery" : "छायाचित्रे" }}
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#donations">{{
-            lang === "en" ? "Donations" : "देणगी"
-          }}</a>
+          <a
+            class="nav-link"
+            routerLink="/donations"
+            routerLinkActive="active-pill"
+            data-bs-toggle="dropdown"
+          >
+            {{ lang === "en" ? "Donations" : "देणगी" }}</a
+          >
         </li>
         <li class="nav-item">
           <a class="nav-link" href="#contact">{{

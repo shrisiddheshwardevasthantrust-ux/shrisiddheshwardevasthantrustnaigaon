@@ -9,5 +9,5 @@ import { CommonModule } from '@angular/common';
   styleUrl: './hero.component.scss'
 })
 export class HeroComponent {
-  @Input() lang: 'en' | 'mr' = 'en';
+  @Input() lang: 'en' | 'mr' = 'mr';
 }

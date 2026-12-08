@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { HeroComponent } from '../../components/hero/hero.component';
 import { QuickActionsComponent } from '../../components/quick-actions/quick-actions.component';
 import { AboutSectionComponent } from '../../components/about-section/about-section.component';
@@ -18,5 +18,6 @@ import { FestivalsGalleryComponent } from '../../components/festivals-gallery/fe
   styleUrl: './home.component.scss'
 })
 export class HomeComponent {
+currentLang = signal<'en' | 'mr'>('mr');
 
 }

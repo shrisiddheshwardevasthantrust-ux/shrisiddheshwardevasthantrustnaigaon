@@ -1,0 +1,12 @@
+@use "../../../styles/variables" as *;
+.img-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid $cream-border;
+  box-shadow: 0 10px 26px rgba(44, 24, 16, 0.12);
+
+  img {
+    height: 345px;
+    object-fit: cover;
+  }
+}

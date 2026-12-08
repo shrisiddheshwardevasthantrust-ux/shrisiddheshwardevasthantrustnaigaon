@@ -1,0 +1,28 @@
+<section class="section-header about-us-header">
+  <div class="container text-white">
+    <h2>Gallery</h2>
+    <p>This is the gallery section.</p>
+  </div>
+</section>
+
+<div class="container py-5">
+  <div class="row">
+    <div class="col-12">
+      <div class="gallery-container">
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-3">
+          @for (photo of photos; track photo.id) {
+            <div class="col">
+              <div class="gallery-tile">
+                <img
+                  [src]="photo.imageUrl"
+                  [alt]="photo.title"
+                  class="img-fluid w-100"
+                />
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
