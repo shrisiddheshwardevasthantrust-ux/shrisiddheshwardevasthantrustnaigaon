@@ -1,11 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HeaderComponent } from './components/header/header.component';
-import { HeroComponent } from './components/hero/hero.component';
-import { QuickActionsComponent } from './components/quick-actions/quick-actions.component';
-import { AboutSectionComponent } from './components/about-section/about-section.component';
-import { TempleFeaturesComponent } from './components/temple-features/temple-features.component';
-import { FestivalsGalleryComponent } from './components/festivals-gallery/festivals-gallery.component';
 import { BottomGridFooterComponent } from './components/bottom-grid-footer/bottom-grid-footer.component';
 import {RouterOutlet} from '@angular/router';
 @Component({
@@ -14,11 +9,6 @@ import {RouterOutlet} from '@angular/router';
   imports: [
     CommonModule,
     HeaderComponent,
-    HeroComponent,
-    QuickActionsComponent,
-    AboutSectionComponent,
-    TempleFeaturesComponent,
-    FestivalsGalleryComponent,
     BottomGridFooterComponent,
     RouterOutlet
   ],

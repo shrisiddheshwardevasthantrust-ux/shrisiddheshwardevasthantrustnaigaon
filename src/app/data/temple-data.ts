@@ -13,6 +13,7 @@ export interface EventItem {
   day: string;
   month: string;
   year: string;
+  title?: string;
   titleMr: string;
   titleEn: string;
   imageUrl: string;
@@ -138,5 +139,43 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     id: 10,
     title: 'Annual Palkhi & Saffron Dindi Procession',
     imageUrl: '../../assets/images/diwali.jpeg'
+  }
+];
+
+export const TRUSTEES: GalleryPhoto[] = [
+  {
+    id: 1,
+    title: 'अध्यक्ष - दत्तात्रय कड',
+    imageUrl: '../../assets/images/datta-kad.jpg'
+  },
+  {
+    id: 2,
+    title: 'उपाध्यक्ष - अतुल खेसे',
+    imageUrl: '../../assets/images/atul-khese.jpg'
+  },
+  {
+    id: 3,
+    title: 'सचिव - बाळासाहेब शेंडगे ',
+    imageUrl: '../../assets/images/shrine1.jpeg'
+  },
+  {
+    id: 4,
+    title: 'खजिनदार - बाळासाहेब भागवत',
+    imageUrl: '../../assets/images/shrine2.jpeg'
+  },
+  {
+    id: 5,
+    title: 'प्रवीण चोपडा',
+    imageUrl: '../../assets/images/shrine3.jpeg'
+  },
+  {
+    id: 6,
+    title: 'दशरथ ठवाळ ',
+    imageUrl: '../../assets/images/shrine4.jpeg'
+  },
+  {
+    id: 7,
+    title: 'भाऊसाहेब कड',
+    imageUrl: '../../assets/images/shrine5.jpeg'
   }
 ];

@@ -1,9 +1,11 @@
-@use '../../../styles/variables' as *;
+@use "../../../styles/variables" as *;
 
 .text-maroon {
   color: $maroon-primary;
 }
-
+.description {
+  white-space: pre-wrap;
+}
 .festival-card {
   background-color: #ffffff;
   border: 1px solid $cream-border;
@@ -14,19 +16,19 @@
   .date-maroon-box {
     background-color: $maroon-primary;
     color: #ffffff;
-    border-radius: 10px;
+    border-radius: 10px 0 0 10px;
     padding: 0.55rem 0.7rem;
-    min-width: 60px;
+    min-width: 100px;
 
     .day {
-      font-size: 1.35rem;
-      font-weight: 800;
-      line-height: 1.1;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.5;
     }
 
     .month-yr {
-      font-size: 0.72rem;
-      line-height: 1.2;
+      font-size: 1rem;
+      line-height: 1.5;
       opacity: 0.92;
     }
   }
@@ -43,15 +45,19 @@
   }
 
   .festival-img-wrap {
-    width: 145px;
-    min-width: 145px;
+    width: 100px;
+    min-width: 100px;
     position: relative;
 
     &::after {
-      content: '';
+      content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(90deg, #ffffff 0%, rgba(255, 255, 255, 0) 35%);
+      background: linear-gradient(
+        90deg,
+        #ffffff 0%,
+        rgba(255, 255, 255, 0) 35%
+      );
     }
 
     img {
@@ -77,4 +83,5 @@
     height: 142px;
     object-fit: cover;
   }
+
 }

@@ -1,0 +1,36 @@
+<section id="festivals" class="py-4">
+  <div class="container-xl px-3">
+    <!-- Section Title Row -->
+    <div
+      class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2"
+    >
+      <div class="flex-grow-1 d-flex justify-content-center">
+        <div class="section-heading-ornament">
+          <div>
+            <span class="marathi-title">विश्वस्त मंडळ</span>
+          </div>
+        </div>
+      </div>
+      <!-- <a href="#" class="btn-maroon-pill">
+        <span>{{ lang === "en" ? "View All Events" : "सर्व उत्सव पहा" }}</span>
+        <i class="bi bi-arrow-right"></i>
+      </a> -->
+    </div>
+  </div>
+  <div class="container">
+    <div class="row row-cols-4 justify-content-center g-3">
+      @for (photo of trustees; track photo.id) {
+        @if ($index < 10) {
+          <div class="col">
+            <div class="card h-100">
+              <img [src]="photo.imageUrl" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title mb-0">{{ photo.title }}</h5>
+              </div>
+            </div>
+          </div>
+        }
+      }
+    </div>
+  </div>
+</section>

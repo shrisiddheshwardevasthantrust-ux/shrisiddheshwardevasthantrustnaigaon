@@ -1,0 +1,46 @@
+<section class="calendar-page">
+  <header class="calendar-heading">
+    <div>
+      <h1>हिंदू सण उत्सव दिनदर्शिका</h1>
+      <p>पुणे, महाराष्ट्र</p>
+    </div>
+  </header>
+
+  <div class="calendar-legend">
+    <span><i class="festival"></i> सण उत्सव</span>
+    <span><i class="vrat"></i> व्रत</span>
+    <span><i class="temple"></i> मंदिर कार्यक्रम</span>
+  </div>
+
+  @if (loading()) {
+    <p>दिनदर्शिका लोड होत आहे...</p>
+  }
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  <full-calendar [options]="calendarOptions"> </full-calendar>
+
+  @if (selectedEvent(); as event) {
+    <div class="event-details">
+      <button class="close" (click)="selectedEvent.set(null)">✕</button>
+
+      <h3>{{ event.title }}</h3>
+
+      <p>{{ event.date }}</p>
+
+      @if (event.description) {
+        <p>{{ event.description }}</p>
+      }
+
+      @if (event.location) {
+        <p>स्थळ: {{ event.location }}</p>
+      }
+
+      @if (event.startTime) {
+        <p>वेळ: {{ event.startTime }}</p>
+      }
+    </div>
+  }
+</section>

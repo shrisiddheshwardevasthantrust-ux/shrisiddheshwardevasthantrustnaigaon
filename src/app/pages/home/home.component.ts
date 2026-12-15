@@ -4,6 +4,7 @@ import { QuickActionsComponent } from '../../components/quick-actions/quick-acti
 import { AboutSectionComponent } from '../../components/about-section/about-section.component';
 import { TempleFeaturesComponent } from '../../components/temple-features/temple-features.component';
 import { FestivalsGalleryComponent } from '../../components/festivals-gallery/festivals-gallery.component';
+import { TrustManagementComponent } from '../../components/trust-management/trust-management.component';
 
 @Component({
   selector: 'app-home',
@@ -12,7 +13,8 @@ import { FestivalsGalleryComponent } from '../../components/festivals-gallery/fe
     QuickActionsComponent,
     AboutSectionComponent,
     TempleFeaturesComponent,
-    FestivalsGalleryComponent
+    FestivalsGalleryComponent,
+    TrustManagementComponent
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss'
