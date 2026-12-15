@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { HeaderComponent } from './components/header/header.component';
 import { BottomGridFooterComponent } from './components/bottom-grid-footer/bottom-grid-footer.component';
 import {RouterOutlet} from '@angular/router';
@@ -7,11 +7,10 @@ import {RouterOutlet} from '@angular/router';
   selector: 'app-root',
   standalone: true,
   imports: [
-    CommonModule,
     HeaderComponent,
     BottomGridFooterComponent,
     RouterOutlet
-  ],
+],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })

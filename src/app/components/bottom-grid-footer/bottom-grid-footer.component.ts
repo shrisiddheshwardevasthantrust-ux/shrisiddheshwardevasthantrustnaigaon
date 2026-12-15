@@ -1,10 +1,10 @@
 import { Component, Input } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 @Component({
   selector: 'app-bottom-grid-footer',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './bottom-grid-footer.component.html',
   styleUrl: './bottom-grid-footer.component.scss'
 })
