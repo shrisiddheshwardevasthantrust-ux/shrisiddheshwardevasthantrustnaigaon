@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 
 import { HeaderComponent } from './components/header/header.component';
 import { BottomGridFooterComponent } from './components/bottom-grid-footer/bottom-grid-footer.component';
@@ -12,6 +12,7 @@ import {RouterOutlet} from '@angular/router';
     RouterOutlet
 ],
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.scss'
 })
 export class AppComponent {

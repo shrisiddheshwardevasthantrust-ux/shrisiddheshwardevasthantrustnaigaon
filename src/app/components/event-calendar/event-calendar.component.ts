@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { HinduEvent } from '../../data/event.model';
 import { HinduCalendarService } from '../../data/services/hindu-calendar.service';
 import {
@@ -14,6 +14,7 @@ import interactionPlugin from '@fullcalendar/angular/interaction';
     FullCalendarModule
   ],
   templateUrl: './event-calendar.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './event-calendar.component.scss'
 
 })

@@ -23,9 +23,9 @@
         @if ($index < 10) {
           <div class="col">
             <div class="card h-100">
-              <img [src]="photo.imageUrl" class="card-img-top" alt="..." />
+              <img [src]="photo?.imageUrl" [attr.alt]="photo?.name" class="card-img-top" alt="..." />
               <div class="card-body">
-                <h5 class="card-title mb-0">{{ photo.title }}</h5>
+                <h5 class="card-title mb-0 text-center">{{ photo?.name }} <br> ({{photo?.title}})</h5>
               </div>
             </div>
           </div>

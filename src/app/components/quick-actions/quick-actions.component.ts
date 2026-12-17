@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 import { QUICK_ACTIONS, QuickActionItem } from '../../data/temple-data';
 
@@ -7,6 +7,7 @@ import { QUICK_ACTIONS, QuickActionItem } from '../../data/temple-data';
   standalone: true,
   imports: [],
   templateUrl: './quick-actions.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './quick-actions.component.scss'
 })
 export class QuickActionsComponent {

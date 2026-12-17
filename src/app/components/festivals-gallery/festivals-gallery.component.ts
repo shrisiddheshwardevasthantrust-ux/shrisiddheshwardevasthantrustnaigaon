@@ -1,4 +1,4 @@
-import { Component, inject, input, Input, signal } from '@angular/core';
+import { Component, inject, input, Input, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FESTIVALS_DATA, GALLERY_PHOTOS, EventItem, GalleryPhoto } from '../../data/temple-data';
 import { RouterLink } from '@angular/router';
@@ -10,6 +10,7 @@ import { HinduCalendarService } from '../../data/services/hindu-calendar.service
   standalone: true,
   imports: [CommonModule, RouterLink],
   templateUrl: './festivals-gallery.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './festivals-gallery.component.scss'
 })
 export class FestivalsGalleryComponent {

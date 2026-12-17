@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterLink } from '@angular/router';
 
@@ -7,6 +7,7 @@ import { RouterLink } from '@angular/router';
   standalone: true,
   imports: [RouterLink],
   templateUrl: './temple-features.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './temple-features.component.scss'
 })
 export class TempleFeaturesComponent {

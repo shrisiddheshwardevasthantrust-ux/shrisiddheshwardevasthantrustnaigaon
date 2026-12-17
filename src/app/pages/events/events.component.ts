@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { HinduEvent } from '../../data/event.model';
 import { HinduCalendarService } from '../../data/services/hindu-calendar.service';
 import {
@@ -13,6 +13,7 @@ import { FestivalsGalleryComponent } from '../../components/festivals-gallery/fe
   selector: 'app-events',
   imports: [FullCalendarModule, FestivalsGalleryComponent],
   templateUrl: './events.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './events.component.scss'
 })
 export class EventsComponent {

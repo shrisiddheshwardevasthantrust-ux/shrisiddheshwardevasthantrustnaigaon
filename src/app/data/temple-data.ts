@@ -23,6 +23,7 @@ export interface GalleryPhoto {
   id: number;
   title: string;
   imageUrl: string;
+  name?: string;
 }
 
 export const QUICK_ACTIONS: QuickActionItem[] = [
@@ -145,37 +146,44 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 export const TRUSTEES: GalleryPhoto[] = [
   {
     id: 1,
-    title: 'अध्यक्ष - दत्तात्रय कड',
+    name: 'दत्तात्रय कड',
+    title: 'अध्यक्ष',
     imageUrl: '../../assets/images/datta-kad.jpg'
   },
   {
     id: 2,
-    title: 'उपाध्यक्ष - अतुल खेसे',
+    name: 'अतुल खेसे',
+    title: 'उपाध्यक्ष',
     imageUrl: '../../assets/images/atul-khese.jpg'
   },
   {
     id: 3,
-    title: 'सचिव - बाळासाहेब शेंडगे ',
+    name:'बाळासाहेब शेंडगे',
+    title: 'सचिव',
     imageUrl: '../../assets/images/shrine1.jpeg'
   },
   {
     id: 4,
-    title: 'खजिनदार - बाळासाहेब भागवत',
+    name: 'बाळासाहेब भागवत',
+    title: 'खजिनदार',
     imageUrl: '../../assets/images/shrine2.jpeg'
   },
   {
     id: 5,
-    title: 'प्रवीण चोपडा',
+    title: 'विश्वस्त',
+    name: 'प्रवीण चोपडा',
     imageUrl: '../../assets/images/shrine3.jpeg'
   },
   {
     id: 6,
-    title: 'दशरथ ठवाळ ',
+    name: 'दशरथ ठवाळ ',
+    title: 'विश्वस्त',
     imageUrl: '../../assets/images/shrine4.jpeg'
   },
   {
     id: 7,
-    title: 'भाऊसाहेब कड',
+    name: 'भाऊसाहेब कड',
+    title: 'विश्वस्त',
     imageUrl: '../../assets/images/shrine5.jpeg'
   }
 ];
