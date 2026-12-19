@@ -11,86 +11,10 @@
   padding: 85px 0;
 }
 
-.section-heading {
-  max-width: 750px;
-  margin: 0 auto 30px;
-}
-
-
-.section-divider,
-.hero-divider {
-  width: 70px;
-  height: 3px;
-  background: #d99a37;
-  margin: 20px auto;
-  border-radius: 5px;
-}
-
 /* Hero */
 
-.history-hero {
-  min-height: 460px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  text-align: center;
-  color: white;
 
-  background:
-          linear-gradient(
-                          rgba(38, 22, 10, 0.70),
-                          rgba(38, 22, 10, 0.75)
-          ),
-          url('/assets/images/temple/temple-banner.jpg')
-          center/cover no-repeat;
-}
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  padding: 80px 15px;
-}
-
-.hero-label {
-  color: #f4c778;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.history-hero h1 {
-  font-size: clamp(38px, 6vw, 62px);
-  font-weight: 900;
-  margin: 20px 0;
-}
-
-.history-hero p {
-  font-size: 19px;
-  color: #f7e8d2;
-}
-
-.history-hero .hero-divider {
-  margin: 25px auto;
-}
-
-.history-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 13px 27px;
-  border-radius: 30px;
-  color: #fff;
-  background: #c47a25;
-  text-decoration: none;
-  font-weight: 700;
-  transition: 0.3s;
-}
-
-.history-btn:hover {
-  background: #e0a64c;
-  color: #38200e;
-  transform: translateY(-3px);
-}
 
 /* Introduction */
 
