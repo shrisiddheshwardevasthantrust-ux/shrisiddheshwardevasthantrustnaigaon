@@ -1,0 +1,309 @@
+:host {
+  display: block;
+  color: #3b2922;
+  font-family: inherit;
+}
+
+/* Hero */
+
+.contact-hero {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background:
+          linear-gradient(rgba(45, 13, 13, 0.78), rgba(45, 13, 13, 0.78)),
+          url('/assets/images/temple/temple-banner.jpg') center/cover no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 70px 15px;
+}
+
+.hero-subtitle {
+  color: #ffc56b;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.contact-hero h1 {
+  margin: 15px 0;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 800;
+}
+
+.contact-hero p {
+  margin-bottom: 10px;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 20px auto 0 !important;
+  color: #f8e9dc;
+  line-height: 1.8;
+}
+
+.hero-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #ffc56b;
+  margin: 20px 0;
+}
+
+.hero-divider span {
+  width: 55px;
+  height: 1px;
+  background: #ffc56b;
+}
+
+
+/* Common Section */
+
+.contact-section,
+.map-section {
+  padding: 75px 0;
+}
+
+.contact-section {
+  background: #fffaf2;
+}
+
+
+/* Contact Cards */
+
+.contact-card {
+  height: 100%;
+  padding: 35px 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #f0dfc8;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(80, 35, 20, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(80, 35, 20, 0.11);
+}
+
+.contact-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #852f27;
+  border-radius: 50%;
+  font-size: 26px;
+}
+
+.contact-card h4 {
+  color: #6e2420;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  color: #75665e;
+  line-height: 1.8;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #a44b23;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #6e2420;
+}
+
+
+/* Map Section */
+
+.map-section {
+  background: #fff;
+}
+
+.map-wrapper {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #ead9c4;
+  background: #fffaf2;
+  box-shadow: 0 10px 35px rgba(80, 35, 20, 0.08);
+}
+
+.map-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px 30px;
+}
+
+.map-info-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #852f27;
+  border-radius: 50%;
+  font-size: 23px;
+}
+
+.map-info h4 {
+  color: #6e2420;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.map-info p {
+  color: #75665e;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.map-container {
+  width: 100%;
+  line-height: 0;
+  background: #f4eadc;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  min-height: 400px;
+}
+
+.map-footer {
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.map-footer p {
+  color: #75665e;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.map-footer p i {
+  color: #a44b23;
+  margin-right: 6px;
+}
+
+.directions-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 22px;
+  color: #fff;
+  background: #852f27;
+  border-radius: 7px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.directions-btn:hover {
+  color: #fff;
+  background: #5e1d1b;
+}
+
+
+/* Closing Section */
+
+.contact-cta {
+  padding: 65px 15px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #76231f, #451514);
+}
+
+.cta-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.cta-content > i {
+  display: block;
+  margin-bottom: 15px;
+  color: #ffc56b;
+  font-size: 40px;
+}
+
+.cta-content h2 {
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.cta-content p {
+  color: #f5ded0;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.cta-content span {
+  color: #ffc56b;
+  font-weight: 700;
+  font-size: 19px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .contact-hero {
+    min-height: 340px;
+  }
+
+  .contact-section,
+  .map-section {
+    padding: 55px 0;
+  }
+
+  .contact-card {
+    padding: 28px 20px;
+  }
+
+  .map-info {
+    padding: 20px;
+    align-items: flex-start;
+  }
+
+  .map-container iframe {
+    min-height: 330px;
+  }
+
+  .map-footer {
+    padding: 20px;
+    align-items: stretch;
+  }
+
+  .directions-btn {
+    width: 100%;
+  }
+}

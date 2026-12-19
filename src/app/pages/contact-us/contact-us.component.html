@@ -1,0 +1,173 @@
+
+<section class="section-header about-us-header">
+    <div class="container text-white">
+        <h2>संपर्क साधा</h2>
+        <p>दर्शनासाठी, धार्मिक कार्यक्रमांसाठी किंवा इतर माहितीसाठी
+            आमच्याशी संपर्क साधा.</p>
+    </div>
+</section>
+
+
+<!-- Contact Information -->
+<section class="contact-section">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-label">आमच्याशी जोडले जा</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title">आपले स्वागत आहे!</span>
+                    </div>
+                </div>
+            </div>
+            <p class="section-subtitle">
+                श्री क्षेत्र सिद्धेश्वर देवस्थान, नायगाव येथे
+                आपले हार्दिक स्वागत आहे.
+            </p>
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Address -->
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+
+                    <h4>मंदिराचा पत्ता</h4>
+
+                    <p>{{ address }}</p>
+                </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="bi bi-telephone-fill"></i>
+                    </div>
+
+                    <h4>संपर्क क्रमांक</h4>
+
+                    @if (phone) {
+                        <p>{{ phone }}</p>
+                        <a class="contact-link" [href]="'tel:' + phone">
+                            फोन करा <i class="bi bi-arrow-right"></i>
+                        </a>
+                    } @else {
+                        <p>संपर्क क्रमांक लवकरच उपलब्ध होईल.</p>
+                    }
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-4">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+
+                    <h4>ई-मेल</h4>
+
+                    @if (email) {
+                        <p>{{ email }}</p>
+                        <a class="contact-link" [href]="'mailto:' + email">
+                            ई-मेल पाठवा <i class="bi bi-arrow-right"></i>
+                        </a>
+                    } @else {
+                        <p>ई-मेल पत्ता लवकरच उपलब्ध होईल.</p>
+                    }
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Google Map Section -->
+<section class="map-section">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-label">आमचे स्थान</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title">मंदिरापर्यंत कसे पोहोचाल?</span>
+                    </div>
+                </div>
+            </div>
+            <p class="section-subtitle">
+                श्री सिद्धेश्वर देवस्थान, नायगाव येथे भेट देण्यासाठी
+                खालील नकाशाचा उपयोग करा.
+            </p>
+        </div>
+
+        <div class="map-wrapper">
+
+            <div class="map-info">
+                <div class="map-info-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                </div>
+
+                <div>
+                    <h4>श्री सिद्धेश्वर देवस्थान</h4>
+                    <p>{{ address }}</p>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe
+                        [src]="safeMapUrl"
+                        title="Shri Siddheshwar Devasthan Naigaon location map"
+                        width="100%"
+                        height="450"
+                        style="border: 0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="map-footer">
+                <p>
+                    <i class="bi bi-info-circle-fill"></i>
+                    नकाशातील स्थान अचूक असल्याची खात्री करूनच प्रवास सुरू करा.
+                </p>
+
+                <a
+                        [href]="directionsUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="directions-btn">
+
+                    <i class="bi bi-sign-turn-right-fill"></i>
+                    दिशानिर्देश मिळवा
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Closing Section -->
+<section class="contact-cta">
+    <div class="container">
+        <div class="cta-content">
+            <i class="bi bi-om"></i>
+
+            <h2>श्री सिद्धेश्वर महाराज प्रसन्न!</h2>
+
+            <p>
+                आपल्या मंदिर भेटीची आम्ही आतुरतेने वाट पाहत आहोत.
+                श्री सिद्धेश्वर महाराजांचा आशीर्वाद सदैव आपल्या पाठीशी राहो.
+            </p>
+
+            <span>॥ जय श्री सिद्धेश्वर ॥</span>
+        </div>
+    </div>
+</section>

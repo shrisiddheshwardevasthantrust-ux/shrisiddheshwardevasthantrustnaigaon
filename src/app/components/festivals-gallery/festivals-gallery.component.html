@@ -1,68 +1,156 @@
-@if (error()) {
-    <p class="error">{{ error() }}</p>
-}
-@if (loading()) {
-    <div class="row g-3 justify-content-center">
-        <div class="spinner-border" role="status">
-            <span class="visually-hidden">सण उत्सव लोड होत आहेत...</span>
-        </div>
-    </div>
-} @else {
+
     <!-- Festivals & Celebrations Section -->
-    <section id="festivals" class="py-4">
-        <div class="container-xl px-3">
-            <!-- Section Title Row -->
-            <div
-                    class="d-flex flex-wrap align-items-center justify-content-between mb-3 gap-2"
-            >
-                <div class="flex-grow-1 d-flex justify-content-center">
-                    <div class="section-heading-ornament">
-                        <div>
-                            <span class="marathi-title">उत्सव आणि सोहळे</span>
-                        </div>
-                    </div>
-                </div>
-                @if (isFromHomePage()) {
-                    <a href="/events" class="btn-maroon-pill">
-                        <span>सर्व उत्सव पहा</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                }
+    <section class="events-section">
+
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="section-heading">
+                <span></span>
+                <h2>उत्सव आणि सोहळे</h2>
+                <span></span>
             </div>
 
-            <!-- 2 Event Cards Row -->
-            <div class="row g-3 justify-content-center">
-                @for (event of events(); track event.title) {
-                    @if ($index < visibleFestivalCounts()) {
-                        <div  [ngClass]="visibleFestivalCounts()=== 2 ? 'col-md-6' : 'col-md-4'">
-                            <div
-                                    class="h-100 festival-card d-flex align-items-stretch overflow-hidden"
-                            >
-                                <!-- Left Date Box + Text -->
-                                <div class="d-flex align-items-center gap-3 flex-grow-1">
-                                    <div
-                                            class="date-maroon-box text-center h-100 d-flex flex-column justify-content-center"
-                                    >
-                                        <div class="day">{{ getEventDay(event) }}</div>
-                                        <div class="month-yr">
-                                            {{ getEventMonth(event) }}<br/>{{ getEventYear(event) }}
-                                        </div>
-                                    </div>
-                                    <div class="p-3">
-                                        <h5 class="font-marathi text-maroon fw-bold mb-1 fs-6">
-                                            {{ event.title }}
-                                        </h5>
-                                        <p class="description">{{ event?.description }}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    }
-                }
+
+            <!-- Month Navigation -->
+            <div class="month-navigation">
+
+                <button
+                        type="button"
+                        class="month-btn"
+                        (click)="previousMonth()"
+                        aria-label="मागील महिना">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <div class="month-title">
+                    {{ monthTitle() }}
+                </div>
+
+                <button
+                        type="button"
+                        class="month-btn"
+                        (click)="nextMonth()"
+                        aria-label="पुढील महिना">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+
+                <button
+                        type="button"
+                        class="today-btn"
+                        (click)="goToCurrentMonth()">
+                    आजचा महिना
+                </button>
+
             </div>
+
+
+            <!-- Loading -->
+            @if (loading()) {
+                <div class="status-message">
+                    <div class="spinner-border text-danger"></div>
+                    <p>कार्यक्रम लोड होत आहेत...</p>
+                </div>
+            } @else if (error()) {
+                <div class="status-message error-message">
+                    <i class="bi bi-exclamation-circle"></i>
+                    <p>{{ error() }}</p>
+                </div>
+            } @else if (sortedEvents().length > 0) {
+
+                <div class="events-grid">
+
+                    @for (event of sortedEvents(); track event.id) {
+
+                        <article class="event-card">
+
+                            <!-- Date Box -->
+                            <div class="event-date">
+
+              <span class="event-day">
+                {{ getEventDay(event) }}
+              </span>
+
+                                <span class="event-month">
+                {{ getEventMonth(event) }}
+              </span>
+
+                                <span class="event-year">
+                {{ getEventYear(event) }}
+              </span>
+
+                            </div>
+
+
+                            <!-- Event Information -->
+                            <div class="event-info">
+
+              <span class="event-category">
+                {{ event.category }}
+              </span>
+
+                                <h3>{{ event.title }}</h3>
+
+                                @if (event.description) {
+                                    <p class="event-description">
+                                        {{ event.description }}
+                                    </p>
+                                }
+
+                                @if (event.startTime || event.endTime) {
+                                    <div class="event-meta">
+                                        <i class="bi bi-clock"></i>
+                                        <span>{{ getEventTime(event) }}</span>
+                                    </div>
+                                }
+
+                                @if (event.location) {
+                                    <div class="event-meta">
+                                        <i class="bi bi-geo-alt"></i>
+                                        <span>{{ event.location }}</span>
+                                    </div>
+                                }
+
+                            </div>
+
+
+                            <!-- Optional Event Image -->
+                            @if (event.imageUrl) {
+                                <div class="event-image">
+                                    <img
+                                            [src]="event.imageUrl"
+                                            [alt]="event.title"
+                                            loading="lazy">
+                                </div>
+                            }
+
+                        </article>
+
+                    }
+
+                </div>
+
+            } @else {
+                <div class="no-events">
+
+                    <div class="no-events-icon">
+                        <i class="bi bi-calendar2-event"></i>
+                    </div>
+
+                    <h3>या महिन्यात कोणतेही कार्यक्रम नाहीत</h3>
+
+                    <p>
+                        कृपया पुढील किंवा मागील महिन्यातील कार्यक्रम पाहण्यासाठी
+                        महिन्याचे navigation वापरा.
+                    </p>
+
+                </div>
+            }
+
         </div>
+
     </section>
-}
+
 @if (showGallery()) {
     <!-- Photo Gallery Section -->
     <section id="gallery" class="py-4">
@@ -89,7 +177,7 @@
 
             <!-- 5 Photo Tiles Strip -->
             <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-3">
-                @for (photo of photos; track photo.id) {
+                @for (photo of photos(); track photo.id) {
                     @if ($index < 10) {
                         <div class="col">
                             <div class="gallery-tile">

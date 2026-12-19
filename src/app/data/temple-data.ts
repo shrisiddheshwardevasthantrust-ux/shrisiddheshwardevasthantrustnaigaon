@@ -24,7 +24,17 @@ export interface GalleryPhoto {
   title: string;
   imageUrl: string;
   name?: string;
+  category?: string;
+  description?: string;
 }
+export enum GalleryCategories {
+  All = 'all',
+  Temple ='Temple',
+  Festivals = 'Festivals',
+  Events = 'Events',
+  Pooja= 'Pooja',
+};
+
 
 export const QUICK_ACTIONS: QuickActionItem[] = [
   {
@@ -92,54 +102,65 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 1,
     title: 'Temple Exterior Architecture',
-    imageUrl: '../../assets/images/temple-front.jpeg'
+    imageUrl: '../../assets/images/temple-front.jpeg',
+    category: GalleryCategories.Temple
   },
   {
     id: 2,
     title: 'Shri Siddheshwar Shivalinga Darshan',
-    imageUrl: '../../assets/images/shrine.jpeg'
+    imageUrl: '../../assets/images/shrine.jpeg',
+    category: GalleryCategories.Pooja
   },
   {
     id: 3,
     title: 'Evening Maha Aarti & Devotees',
-    imageUrl: '../../assets/images/shrine1.jpeg'
+    imageUrl: '../../assets/images/shrine1.jpeg',
+    category: GalleryCategories.Pooja
   },
   {
     id: 4,
     title: 'Carved Stone Mandapam Pillars',
-    imageUrl: '../../assets/images/shrine2.jpeg'
+    imageUrl: '../../assets/images/shrine2.jpeg',
+    category: GalleryCategories.Pooja
   },
   {
     id: 5,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/shrine3.jpeg'
+    imageUrl: '../../assets/images/shrine3.jpeg',
+    category: GalleryCategories.Pooja
   },
   {
     id: 6,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/shrine4.jpeg'
+    imageUrl: '../../assets/images/shrine4.jpeg',
+    category: GalleryCategories.Pooja
   },
   {
     id: 7,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/shrine5.jpeg'
+    imageUrl: '../../assets/images/shrine5.jpeg',
+    category: GalleryCategories.Pooja
   },{
     id: 8,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/diwali.jpeg'
+    imageUrl: '../../assets/images/diwali.jpeg',
+    category: GalleryCategories.Festivals
   },{
     id: 9,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/diwali.jpeg'
+    imageUrl: '../../assets/images/diwali.jpeg',
+    category: GalleryCategories.Festivals
   },{
     id: 10,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/diwali.jpeg'
+    imageUrl: '../../assets/images/diwali.jpeg',
+    category: GalleryCategories.Festivals
   },
   {
     id: 10,
     title: 'Annual Palkhi & Saffron Dindi Procession',
-    imageUrl: '../../assets/images/diwali.jpeg'
+    imageUrl: '../../assets/images/diwali.jpeg',
+    category: GalleryCategories.Festivals
   }
 ];
 

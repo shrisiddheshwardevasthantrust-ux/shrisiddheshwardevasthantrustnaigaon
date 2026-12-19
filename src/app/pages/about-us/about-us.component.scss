@@ -1,0 +1,529 @@
+
+:host {
+  display: block;
+  --temple-orange: #a95716;
+  --temple-gold: #d49a32;
+  --temple-dark: #713d14;
+  --temple-cream: #fffaf0;
+  --temple-text: #695747;
+}
+
+/* HERO */
+
+.about-hero {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+          url('/assets/images/about/temple-banner.jpg')
+          center 45% / cover no-repeat;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+                  rgba(35, 18, 5, .70),
+                  rgba(35, 18, 5, .80)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 80px 15px;
+}
+
+.hero-subtitle {
+  color: #f2c66d;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  max-width: 650px;
+  margin: 20px auto 30px;
+  line-height: 1.8;
+  color: #f4e8d6;
+}
+
+.gold-divider {
+  color: #e8b64d;
+  font-size: 25px;
+}
+
+.btn-gold {
+  background: var(--temple-gold);
+  color: #fff;
+  border-radius: 30px;
+  padding: 12px 30px;
+  border: 1px solid var(--temple-gold);
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  background: var(--temple-orange);
+  color: white;
+}
+
+/* COMMON */
+
+.section-label {
+  color: var(--temple-orange);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  color: var(--temple-dark);
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 4vw, 38px);
+  margin-top: 12px;
+  margin-bottom: 15px;
+}
+
+.section-divider {
+  width: 65px;
+  height: 3px;
+  background: var(--temple-gold);
+  margin-bottom: 25px;
+}
+
+.section-description {
+  max-width: 650px;
+  margin: 15px auto 0;
+  color: var(--temple-text);
+  line-height: 1.8;
+}
+
+/* INTRODUCTION */
+
+.about-intro {
+  background: white;
+}
+
+.intro-image-wrapper {
+  position: relative;
+  padding: 0 20px 20px 0;
+}
+
+.intro-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.intro-image-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 20px 0 0 20px;
+  border: 3px solid var(--temple-gold);
+  border-radius: 12px;
+}
+
+.image-decoration {
+  position: absolute;
+  z-index: 2;
+  bottom: 35px;
+  left: 25px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--temple-orange);
+  color: white;
+  font-size: 30px;
+}
+
+.about-intro p {
+  color: var(--temple-text);
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.location-info {
+  color: var(--temple-orange);
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.location-info i {
+  margin-right: 8px;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+  background: var(--temple-cream);
+}
+
+.purpose-card {
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  border: 1px solid #f0dfc0;
+  box-shadow: 0 5px 25px rgba(70, 43, 15, .06);
+  transition: transform .3s ease;
+}
+
+.purpose-card:hover {
+  transform: translateY(-5px);
+}
+
+.purpose-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  background: #fff0d4;
+  color: var(--temple-orange);
+  border-radius: 50%;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.purpose-card h3 {
+  color: var(--temple-dark);
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.purpose-card p,
+.purpose-card li {
+  color: var(--temple-text);
+  line-height: 1.8;
+}
+
+.purpose-card ul {
+  padding: 0;
+  list-style: none;
+  margin-top: 20px;
+}
+
+.purpose-card li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.purpose-card li i {
+  color: var(--temple-gold);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.vision-card {
+  border-top: 4px solid var(--temple-gold);
+}
+
+/* ACTIVITIES */
+
+.activities-section {
+  background: white;
+}
+
+.activity-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #eee2d1;
+  box-shadow: 0 5px 20px rgba(70, 43, 15, .07);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(70, 43, 15, .13);
+}
+
+.activity-image {
+  height: 190px;
+  overflow: hidden;
+}
+
+.activity-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.activity-card:hover .activity-image img {
+  transform: scale(1.08);
+}
+
+.activity-content {
+  position: relative;
+  padding: 25px 20px;
+}
+
+.activity-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--temple-orange);
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  margin-top: -48px;
+  margin-bottom: 18px;
+  position: relative;
+  border: 3px solid white;
+}
+
+.activity-content h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  color: var(--temple-dark);
+}
+
+.activity-content p {
+  font-size: 13px;
+  color: var(--temple-text);
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* EDUCATION */
+
+.education-section {
+  background: var(--temple-cream);
+}
+
+.education-image {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 12px 12px 0 #e6c58d;
+}
+
+.education-section p {
+  color: var(--temple-text);
+  line-height: 1.9;
+}
+
+.education-note {
+  color: var(--temple-orange) !important;
+  font-weight: 600;
+  border-left: 3px solid var(--temple-gold);
+  padding-left: 15px;
+}
+
+/* TRUSTEES */
+
+.trustees-section {
+  background: white;
+}
+
+.trustee-card {
+  background: var(--temple-cream);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eddfc8;
+  cursor: pointer;
+  transition: transform .3s, box-shadow .3s;
+  text-align: center;
+}
+
+.trustee-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(70, 43, 15, .12);
+}
+
+.trustee-image {
+  height: 245px;
+  overflow: hidden;
+  background: #f0e5d5;
+}
+
+.trustee-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform .5s;
+}
+
+.trustee-card:hover .trustee-image img {
+  transform: scale(1.06);
+}
+
+.trustee-info {
+  padding: 20px 10px;
+}
+
+.trustee-info h3 {
+  font-size: 18px;
+  font-family: Georgia, serif;
+  color: var(--temple-dark);
+  margin-bottom: 7px;
+}
+
+.trustee-info span {
+  color: var(--temple-orange);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.trustee-line {
+  width: 40px;
+  height: 2px;
+  background: var(--temple-gold);
+  margin: 12px auto;
+}
+
+.trustee-info small {
+  color: #85715d;
+}
+
+/* TRUSTEE POPUP */
+
+.trustee-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(20, 12, 5, .85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.trustee-modal-content {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  animation: modalIn .25s ease;
+}
+
+.trustee-modal-content img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #e8c47c;
+}
+
+.trustee-modal-content h3 {
+  color: var(--temple-dark);
+  font-family: Georgia, serif;
+}
+
+.trustee-modal-content span {
+  color: var(--temple-orange);
+  font-weight: 600;
+}
+
+.trustee-modal-content p {
+  color: var(--temple-text);
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  border: 0;
+  background: none;
+  font-size: 30px;
+  color: #71451c;
+  cursor: pointer;
+}
+
+/* COMMITMENT */
+
+.commitment-section {
+  background:
+          linear-gradient(rgba(70, 31, 5, .90), rgba(70, 31, 5, .90)),
+          url('/assets/images/temple-hero.png')
+          center / cover;
+  color: white;
+}
+
+.commitment-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 40px);
+  max-width: 850px;
+  margin: 20px auto;
+  line-height: 1.4;
+}
+
+.commitment-section p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #f1e2cc;
+  line-height: 1.8;
+}
+
+.commitment-symbol {
+  font-size: 45px;
+  color: #e8b64d;
+  margin-top: 20px;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+  .about-hero {
+    min-height: 380px;
+  }
+
+  .intro-image {
+    height: 300px;
+  }
+
+  .education-image {
+    height: 280px;
+  }
+
+  .trustee-image {
+    height: 190px;
+  }
+
+  .purpose-card {
+    padding: 25px;
+  }
+
+  .activity-image {
+    height: 180px;
+  }
+
+}

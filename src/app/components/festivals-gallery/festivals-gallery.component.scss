@@ -85,3 +85,348 @@
   }
 
 }
+
+:host {
+  display: block;
+  font-family: Georgia, "Noto Serif Devanagari", serif;
+}
+
+/* Hero */
+.events-hero {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+          linear-gradient(90deg, rgba(119, 0, 0, 0.96), rgba(160, 10, 0, 0.75)),
+          url('/assets/images/temple/temple-banner.jpg') center/cover no-repeat;
+}
+
+.hero-content {
+  padding: 55px 0;
+}
+
+.hero-content h1 {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 19px;
+  margin: 0;
+  color: #fff1e8;
+}
+
+
+/* Main Section */
+.events-section {
+  background: #fbf6ed;
+  min-height: 450px;
+  padding: 35px 0 70px;
+}
+
+
+/* Heading */
+.section-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.section-heading span {
+  width: 125px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9ad7c);
+}
+
+.section-heading span:last-child {
+  transform: rotate(180deg);
+}
+
+.section-heading h2 {
+  color: #781719;
+  font-size: 29px;
+  font-weight: 700;
+  margin: 0;
+}
+
+
+/* Month Navigation */
+.month-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.month-title {
+  min-width: 190px;
+  text-align: center;
+  color: #781719;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.month-btn {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #781719;
+  border-radius: 50%;
+  background: #fff;
+  color: #781719;
+  transition: 0.3s;
+}
+
+.month-btn:hover {
+  background: #781719;
+  color: #fff;
+}
+
+.today-btn {
+  border: none;
+  border-radius: 22px;
+  padding: 9px 18px;
+  background: #e87521;
+  color: white;
+  font-size: 14px;
+}
+
+.today-btn:hover {
+  background: #c95812;
+}
+
+
+/* Event Grid */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+
+/* Event Card */
+.event-card {
+  display: flex;
+  min-height: 175px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e4d6c1;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(75, 35, 15, 0.07);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(75, 35, 15, 0.13);
+}
+
+
+/* Date Panel */
+.event-date {
+  flex: 0 0 122px;
+  background: #801719;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 10px;
+  text-align: center;
+}
+
+.event-day {
+  font-size: 31px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.event-month {
+  font-size: 19px;
+  margin-top: 5px;
+}
+
+.event-year {
+  font-size: 17px;
+  margin-top: 5px;
+}
+
+
+/* Event Details */
+.event-info {
+  flex: 1;
+  padding: 24px 28px;
+  min-width: 0;
+}
+
+.event-category {
+  display: inline-block;
+  color: #bd641f;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.event-info h3 {
+  color: #781719;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.event-description {
+  color: #443b35;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.event-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #74645a;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.event-meta i {
+  color: #a34b1d;
+}
+
+
+/* Optional Image */
+.event-image {
+  flex: 0 0 125px;
+  padding: 10px;
+}
+
+.event-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* Loading / Error / Empty */
+.status-message,
+.no-events {
+  text-align: center;
+  padding: 55px 20px;
+  color: #781719;
+}
+
+.status-message p {
+  margin-top: 15px;
+}
+
+.error-message {
+  color: #a52222;
+}
+
+.no-events-icon {
+  font-size: 48px;
+  color: #b66a2c;
+  margin-bottom: 15px;
+}
+
+.no-events h3 {
+  font-size: 22px;
+  color: #781719;
+}
+
+.no-events p {
+  color: #75665b;
+}
+
+
+/* Responsive */
+@media (max-width: 991px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .events-hero {
+    min-height: 210px;
+  }
+
+  .hero-content h1 {
+    font-size: 29px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .events-section {
+    padding: 28px 0 45px;
+  }
+
+  .section-heading {
+    gap: 10px;
+  }
+
+  .section-heading span {
+    width: 45px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  .month-navigation {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .month-title {
+    min-width: 145px;
+    font-size: 18px;
+  }
+
+  .event-card {
+    min-height: 145px;
+    border-radius: 12px;
+  }
+
+  .event-date {
+    flex-basis: 85px;
+    padding: 12px 5px;
+  }
+
+  .event-day {
+    font-size: 25px;
+  }
+
+  .event-month {
+    font-size: 15px;
+  }
+
+  .event-year {
+    font-size: 14px;
+  }
+
+  .event-info {
+    padding: 17px 14px;
+  }
+
+  .event-info h3 {
+    font-size: 18px;
+  }
+
+  .event-description {
+    font-size: 15px;
+  }
+
+  .event-image {
+    display: none;
+  }
+}

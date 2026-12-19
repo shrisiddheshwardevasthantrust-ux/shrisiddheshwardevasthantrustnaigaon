@@ -1,1 +1,226 @@
-<p>donations works!</p>
+
+<section class="section-header about-us-header">
+    <div class="container text-white">
+        <h2>देणगी अर्पण करा</h2>
+        <p> आपल्या भक्तीचे योगदान मंदिराच्या विकासासाठी,
+            धार्मिक परंपरांच्या जतनासाठी आणि भाविकांच्या सेवेसाठी.</p>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="donation-intro" id="donation-details">
+
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-label">देणगीचे महत्त्व</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title">आपले योगदान, मंदिराचा विकास</span>
+                    </div>
+                </div>
+            </div>
+            <p class="section-subtitle">
+                नायगावचे ग्रामदैवत आणि भाविकांच्या श्रद्धेचे स्थान
+            </p>
+        </div>
+        <div class="intro-content">
+
+            <div class="intro-icon">
+                <i class="bi bi-hands-praying"></i>
+            </div>
+
+            <p>
+                श्री सिद्धेश्वर देवस्थान ट्रस्ट, नायगाव हे मंदिराच्या
+                धार्मिक परंपरा, सांस्कृतिक वारसा आणि भाविकांच्या
+                सेवेसाठी कार्यरत आहे.
+
+                मंदिराची देखभाल, धार्मिक उत्सवांचे आयोजन,
+                मंदिर परिसराचा विकास आणि भाविकांसाठी
+                आवश्यक सुविधांची निर्मिती यासाठी देणगीचे
+                महत्त्वपूर्ण योगदान असते.
+
+                आपली प्रत्येक देणगी मंदिराच्या विकासासाठी
+                आणि धार्मिक कार्यांच्या सातत्यासाठी मोलाची
+                मदत ठरू शकते.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DONATION WORKS -->
+<section class="donation-works">
+
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-label">देणगीचा उपयोग</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title">आपल्या योगदानातून होणारी कार्ये</span>
+                    </div>
+                </div>
+            </div>
+            <p class="section-subtitle">
+                मंदिर आणि भाविकांच्या सेवेसाठी राबविण्यात येणाऱ्या
+                विविध उपक्रमांना आपले सहकार्य लाभते.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            @for (work of donationWorks; track work.title) {
+
+                <div class="col-lg-6">
+
+                    <div class="work-card">
+
+                        <div class="work-image">
+                            <img
+                                    [src]="work.image"
+                                    [alt]="work.title"
+                                    loading="lazy">
+
+                            <div class="work-icon">
+                                <i class="bi" [class]="work.icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="work-content">
+
+                            <h3>{{ work.title }}</h3>
+
+                            <p>{{ work.description }}</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            }
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DONATION PAYMENT -->
+<section class="payment-section">
+
+    <div class="container">
+
+        <div class="payment-card">
+
+            <div class="payment-content">
+
+        <span class="payment-label">
+          देणगी अर्पण करण्यासाठी
+        </span>
+
+                <h2>आपली देणगी सादर करा</h2>
+
+                <p>
+                    श्री सिद्धेश्वर महाराजांच्या चरणी आपले
+                    योगदान समर्पित करण्यासाठी खालील
+                    देणगी विभागाचा वापर करा.
+                </p>
+
+                <div class="payment-note">
+                    <i class="bi bi-shield-check"></i>
+
+                    <span>
+            कृपया देणगी देण्यापूर्वी खात्याची माहिती
+            आणि अधिकृत तपशील तपासून घ्या.
+          </span>
+                </div>
+
+            </div>
+
+
+            <div class="qr-placeholder">
+
+                <div class="qr-frame">
+
+                    <i class="bi bi-qr-code-scan"></i>
+
+                    <h4>UPI QR Code</h4>
+
+                    <p>
+                        अधिकृत QR Code लवकरच येथे उपलब्ध होईल.
+                    </p>
+
+                </div>
+
+                <span class="qr-caption">
+          Google Pay | PhonePe | Paytm
+        </span>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TRANSPARENCY -->
+<section class="transparency-section">
+
+    <div class="container">
+
+        <div class="transparency-card">
+
+            <div class="transparency-icon">
+                <i class="bi bi-heart-handshake"></i>
+            </div>
+
+            <div>
+                <h2>विश्वास आणि पारदर्शकता</h2>
+
+                <p>
+                    भाविकांनी दिलेल्या देणगीचा योग्य आणि जबाबदारीने
+                    वापर व्हावा यासाठी ट्रस्ट कटिबद्ध आहे.
+                    देणगीच्या वापरासंबंधी अधिकृत माहिती आणि
+                    उपलब्ध तपशील ट्रस्टकडून मिळवता येतील.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- THANK YOU -->
+<section class="donation-thankyou">
+
+    <div class="container">
+
+        <div class="thankyou-content">
+
+            <i class="bi bi-flower1"></i>
+
+            <h2>श्री सिद्धेश्वर महाराज प्रसन्न!</h2>
+
+            <h3>आपल्या सहकार्याबद्दल मनःपूर्वक धन्यवाद.</h3>
+
+            <p>
+                आपल्या योगदानातून मंदिराचा धार्मिक वारसा,
+                परंपरा आणि भाविकांची सेवा अधिक समृद्ध होवो,
+                हीच श्री सिद्धेश्वर महाराजांच्या चरणी प्रार्थना.
+            </p>
+
+            <span>॥ जय श्री सिद्धेश्वर ॥</span>
+
+        </div>
+
+    </div>
+
+</section>

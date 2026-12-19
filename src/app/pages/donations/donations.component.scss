@@ -1,0 +1,423 @@
+
+:host {
+  display: block;
+  color: #40312a;
+  background: #fbf6ed;
+  font-family: Georgia, "Noto Serif Devanagari", serif;
+}
+
+/* Hero */
+.donation-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  background:
+          url('/assets/images/temple/temple-banner.jpg')
+          center 45% / cover no-repeat;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+                  90deg,
+                  rgba(80, 5, 5, .94),
+                  rgba(120, 15, 10, .75),
+                  rgba(80, 5, 5, .35)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.hero-subtitle {
+  color: #ffd69b;
+  font-size: 16px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.hero-divider {
+  width: 90px;
+  height: 3px;
+  background: #e8a34b;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  max-width: 650px;
+  font-size: 19px;
+  line-height: 1.9;
+  color: #fff1df;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background: #e58b32;
+  color: white;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.hero-btn:hover {
+  background: #c86b1b;
+  transform: translateY(-2px);
+}
+
+
+/* Common heading */
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading > span {
+  color: #b36a25;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.section-heading h2 {
+  color: #781719;
+  font-size: 31px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.heading-line {
+  width: 75px;
+  height: 3px;
+  background: #d68b38;
+  margin: 15px auto;
+}
+
+.section-heading p {
+  color: #75645a;
+  font-size: 16px;
+}
+
+
+/* Introduction */
+.donation-intro {
+  padding: 75px 0;
+  background: #fffaf2;
+}
+
+.intro-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro-icon {
+  font-size: 52px;
+  color: #b16a29;
+  margin-bottom: 15px;
+}
+
+.intro-content p {
+  color: #5f5148;
+  font-size: 18px;
+  line-height: 2;
+}
+
+
+/* Donation work cards */
+.donation-works {
+  padding: 75px 0;
+  background: #f7efe2;
+}
+
+.work-card {
+  height: 100%;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #eadbc7;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(80, 35, 10, .06);
+  transition: .3s;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(80, 35, 10, .12);
+}
+
+.work-image {
+  height: 220px;
+  position: relative;
+}
+
+.work-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work-icon {
+  position: absolute;
+  bottom: -24px;
+  left: 25px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #801719;
+  color: white;
+  font-size: 23px;
+  border: 4px solid white;
+}
+
+.work-content {
+  padding: 38px 25px 25px;
+}
+
+.work-content h3 {
+  color: #801719;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.work-content p {
+  color: #6e5e52;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* Payment */
+.payment-section {
+  padding: 75px 0;
+  background: #fffaf2;
+}
+
+.payment-card {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 35px;
+  padding: 45px;
+  border-radius: 22px;
+  background: #801719;
+  color: white;
+  box-shadow: 0 12px 35px rgba(80, 15, 15, .15);
+}
+
+.payment-label {
+  color: #ffd49b;
+  font-size: 15px;
+}
+
+.payment-content h2 {
+  font-size: 31px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.payment-content p {
+  color: #f6dfd0;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.payment-note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 25px;
+  padding: 15px;
+  background: rgba(255,255,255,.1);
+  border-radius: 10px;
+  color: #ffebd6;
+}
+
+.payment-note i {
+  font-size: 23px;
+  color: #f5bd76;
+}
+
+.qr-placeholder {
+  text-align: center;
+}
+
+.qr-frame {
+  max-width: 250px;
+  min-height: 240px;
+  margin: auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fffaf2;
+  color: #801719;
+  border: 3px dashed #d8a15d;
+  border-radius: 15px;
+}
+
+.qr-frame > i {
+  font-size: 65px;
+  color: #b36a25;
+  margin-bottom: 12px;
+}
+
+.qr-frame h4 {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.qr-frame p {
+  color: #78665a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.qr-caption {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ffe3bd;
+  font-size: 14px;
+}
+
+
+/* Transparency */
+.transparency-section {
+  padding: 65px 0;
+  background: #f7efe2;
+}
+
+.transparency-card {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  max-width: 950px;
+  margin: auto;
+  padding: 35px;
+  background: #fffaf2;
+  border-left: 5px solid #d58a37;
+  border-radius: 12px;
+}
+
+.transparency-icon {
+  font-size: 55px;
+  color: #a45a24;
+}
+
+.transparency-card h2 {
+  color: #801719;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.transparency-card p {
+  color: #68594e;
+  line-height: 1.9;
+  margin: 0;
+}
+
+
+/* Thank you */
+.donation-thankyou {
+  padding: 65px 0;
+  text-align: center;
+  color: white;
+  background: #801719;
+}
+
+.thankyou-content > i {
+  font-size: 45px;
+  color: #f2b968;
+}
+
+.thankyou-content h2 {
+  font-size: 30px;
+  color: #ffdda8;
+  margin: 15px 0;
+}
+
+.thankyou-content h3 {
+  font-size: 19px;
+}
+
+.thankyou-content p {
+  max-width: 700px;
+  margin: 20px auto;
+  color: #f5dfd3;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.thankyou-content span {
+  color: #f4c17c;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+/* Responsive */
+@media (max-width: 767px) {
+
+  .donation-hero {
+    min-height: 300px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .donation-intro,
+  .donation-works,
+  .payment-section {
+    padding: 50px 0;
+  }
+
+  .intro-content p {
+    font-size: 16px;
+  }
+
+  .payment-card {
+    grid-template-columns: 1fr;
+    padding: 25px 18px;
+    gap: 30px;
+  }
+
+  .payment-content h2 {
+    font-size: 25px;
+  }
+
+  .transparency-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 18px;
+  }
+
+  .thankyou-content h2 {
+    font-size: 25px;
+  }
+
+}

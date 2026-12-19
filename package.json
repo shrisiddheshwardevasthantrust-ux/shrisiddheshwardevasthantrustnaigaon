@@ -20,6 +20,7 @@
     "@angular/router": "^22.3.3",
     "@fullcalendar/angular": "^7.1.5",
     "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
     "firebase": "^11.10.0",
     "fullcalendar": "^7.1.5",
     "papaparse": "^5.7.2",

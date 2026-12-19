@@ -1,6 +1,408 @@
 <section class="section-header about-us-header">
   <div class="container text-white">
-    <h2>About Us</h2>
-    <p>This is the temple history section.</p>
+    <h2>आमच्याविषयी</h2>
+    <p>धर्मसेवा, समाजसेवा आणि संस्कृती संवर्धन यासाठी समर्पित एक सेवाभावी संस्था.</p>
   </div>
 </section>
+<!-- ट्रस्टची ओळख -->
+<section class="about-intro py-5" id="our-story">
+
+    <div class="container py-lg-5">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <div class="intro-image-wrapper">
+
+                    <img
+                            src="../../../assets/images/temple-front.jpeg"
+                            alt="श्री सिद्धेश्वर देवस्थान"
+                            class="img-fluid intro-image">
+
+                    <div class="image-decoration">ॐ</div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+                <div class="eyebrow-line mb-2">
+                    <span>आमची ओळख</span>
+                </div>
+
+                <h2 class="about-heading font-serif mb-3">
+                    श्री सिद्धेश्वर देवस्थान ट्रस्ट
+                </h2>
+                <p>
+                    श्री सिद्धेश्वर देवस्थान ट्रस्ट, नायगाव ही
+                    धार्मिक परंपरांचे जतन, देवस्थानाचे व्यवस्थापन
+                    आणि सामाजिक विकासासाठी कार्य करण्याच्या
+                    उद्देशाने समर्पित संस्था आहे.
+                </p>
+
+                <p>
+                    देवस्थानातील धार्मिक कार्यक्रम, सण-उत्सव,
+                    शैक्षणिक उपक्रम आणि समाजोपयोगी कार्यांच्या
+                    माध्यमातून समाजातील एकोपा आणि सांस्कृतिक
+                    वारसा जपण्याचा ट्रस्टचा प्रयत्न आहे.
+                </p>
+
+                <p>
+                    विश्वस्त मंडळ, भाविक भक्त, ग्रामस्थ आणि
+                    हितचिंतक यांच्या सहकार्याने ट्रस्ट आपले
+                    विविध उपक्रम राबवित आहे.
+                </p>
+
+                <div class="location-info">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    नायगाव, महाराष्ट्र
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ध्येय आणि दृष्टी -->
+<section class="mission-section py-5">
+    <div class="container py-lg-4">
+        <div class="text-center  mb-5">
+        <span class="section-label">आमचा उद्देश</span>
+        <div class="flex-grow-1 d-flex justify-content-center">
+
+            <div class="section-heading-ornament">
+                <div>
+                    <span class="marathi-title"> आमचे ध्येय आणि दृष्टी</span>
+                </div>
+            </div>
+        </div>
+        </div>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <div class="purpose-card h-100">
+
+                    <div class="purpose-icon">
+                        <i class="bi bi-bullseye"></i>
+                    </div>
+
+                    <h3>आमचे ध्येय</h3>
+
+                    <p>
+                        धार्मिक परंपरांचे जतन करणे, भाविकांना
+                        आवश्यक सुविधा उपलब्ध करून देणे आणि
+                        समाजाच्या शैक्षणिक व सामाजिक विकासासाठी
+                        योगदान देणे हे आमचे प्रमुख ध्येय आहे.
+                    </p>
+
+                    <ul>
+                        @for (point of missionPoints; track point) {
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                {{ point }}
+                            </li>
+                        }
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="purpose-card vision-card h-100">
+
+                    <div class="purpose-icon">
+                        <i class="bi bi-eye"></i>
+                    </div>
+
+                    <h3>आमची दृष्टी</h3>
+
+                    <p>
+                        भक्ती, संस्कृती, शिक्षण आणि समाजसेवा
+                        यांचा संगम असलेली एक आदर्श संस्था
+                        निर्माण करणे हे आमचे ध्येय आहे.
+                    </p>
+
+                    <ul>
+                        @for (point of visionPoints; track point) {
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                {{ point }}
+                            </li>
+                        }
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ट्रस्टची कार्ये -->
+<section class="activities-section py-3">
+
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <span class="section-label">आमचे कार्य</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title">ट्रस्टची प्रमुख कार्ये</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="section-description">
+                धार्मिक, सांस्कृतिक, शैक्षणिक आणि सामाजिक
+                क्षेत्रात विविध उपक्रम राबविण्यासाठी आमचे प्रयत्न.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @for (activity of activities(); track activity.title) {
+
+                <div class="col-sm-6 col-lg-3">
+
+                    <div class="activity-card h-100">
+
+                        <div class="activity-image">
+
+                            <img
+                                    [src]="activity.image"
+                                    [alt]="activity.title"
+                                    loading="lazy">
+
+                        </div>
+
+                        <div class="activity-content">
+
+                            <div class="activity-icon">
+                                <i [class]="activity.icon"></i>
+                            </div>
+
+                            <h3>{{ activity.title }}</h3>
+
+                            <p>{{ activity.description }}</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- शैक्षणिक कार्य -->
+<section class="education-section py-5">
+
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <img
+                        src="assets/images/school.jpeg"
+                        alt="शैक्षणिक विकास उपक्रम"
+                        class="img-fluid education-image">
+
+            </div>
+
+            <div class="col-lg-6">
+                <div class="eyebrow-line mb-2">
+                    <span>शिक्षणातून उज्ज्वल भविष्य</span>
+                </div>
+
+                <h2 class="about-heading font-serif mb-3">
+                    शैक्षणिक विकासासाठी योगदान
+                </h2>
+
+                <p>
+                    शिक्षण हे समाजाच्या सर्वांगीण विकासाचे
+                    महत्त्वाचे साधन आहे. विद्यार्थ्यांना
+                    दर्जेदार शैक्षणिक सुविधा उपलब्ध होणे
+                    आवश्यक आहे.
+                </p>
+
+                <p>
+                    श्री सिद्धेश्वर देवस्थान ट्रस्टच्या नायगाव
+                    येथील शाळेच्या शैक्षणिक पायाभूत सुविधांच्या
+                    विकासासाठी Villoo Poonawalla Foundation
+                    आणि Round Table India यांच्या सहकार्याने
+                    एक उपक्रम राबविण्यात आल्याची नोंद आहे.
+                </p>
+
+                <p>
+                    या उपक्रमाच्या प्रारंभिक आराखड्यामध्ये
+                    आठ वर्गखोल्या, प्रयोगशाळा, मनोरंजनाच्या
+                    सुविधा आणि इतर शैक्षणिक पायाभूत सुविधांचा
+                    समावेश होता.
+                </p>
+
+                <p class="education-note">
+                    आजचे शिक्षण म्हणजे उद्याच्या उज्ज्वल
+                    भविष्याची पायाभरणी.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- विश्वस्त मंडळ -->
+<section class="trustees-section py-5">
+
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <span class="section-label">आमचे नेतृत्व</span>
+            <div class="flex-grow-1 d-flex justify-content-center">
+
+                <div class="section-heading-ornament">
+                    <div>
+                        <span class="marathi-title"> विश्वस्त मंडळ</span>
+                    </div>
+                </div>
+            </div>
+            <p class="section-description">
+                ट्रस्टच्या विविध उपक्रमांना दिशा देणारे
+                आणि देवस्थानाच्या विकासासाठी योगदान देणारे
+                आमचे विश्वस्त.
+            </p>
+
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            @for (trustee of trustees(); track trustee.name) {
+
+                <div class="col-6 col-md-4 col-lg-3">
+
+                    <button
+                            type="button"
+                            class="trustee-card h-100 w-100"
+                            (click)="openTrustee(trustee)">
+
+                        <div class="trustee-image">
+
+                            <img
+                                    [src]="trustee.image"
+                                    [alt]="trustee.name"
+                                    loading="lazy">
+
+                        </div>
+
+                        <div class="trustee-info">
+
+                            <h3>{{ trustee.name }}</h3>
+                            <span>{{ trustee.designation }}</span>
+                           <p><small>माहिती पहा +</small></p>
+
+                        </div>
+
+                    </button>
+
+                </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- विश्वस्त माहिती पॉपअप -->
+@if (selectedTrustee(); as trustee) {
+
+    <div
+            class="trustee-modal"
+            (click)="closeTrustee()">
+
+        <div
+                class="trustee-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-label="विश्वस्त माहिती"
+                (click)="$event.stopPropagation()">
+
+            <button
+                    type="button"
+                    class="modal-close"
+                    aria-label="बंद करा"
+                    (click)="closeTrustee()">
+                &times;
+            </button>
+
+            <img
+                    [src]="trustee.image"
+                    [alt]="trustee.name">
+
+            <h3>{{ trustee.name }}</h3>
+
+            <span>{{ trustee.designation }}</span>
+
+            <p>{{ trustee.description }}</p>
+
+        </div>
+
+    </div>
+
+}
+
+
+<!-- आमची बांधिलकी -->
+<section class="commitment-section py-5">
+
+    <div class="container text-center py-4">
+
+        <span class="section-label">आमची बांधिलकी</span>
+
+        <h2>
+            भक्ती, सेवा आणि समाजविकासासाठी
+            आमचा सदैव प्रयत्न
+        </h2>
+
+        <p>
+            श्री सिद्धेश्वरांच्या आशीर्वादाने आणि
+            भाविक भक्तांच्या सहकार्याने धार्मिक,
+            सांस्कृतिक आणि समाजोपयोगी कार्याचा
+            वारसा पुढे नेण्यासाठी आम्ही कटिबद्ध आहोत.
+        </p>
+
+        <div class="commitment-symbol">ॐ</div>
+
+    </div>
+
+</section>
+

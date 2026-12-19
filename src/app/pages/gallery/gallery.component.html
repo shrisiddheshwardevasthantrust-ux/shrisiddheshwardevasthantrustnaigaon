@@ -1,28 +1,139 @@
 <section class="section-header about-us-header">
   <div class="container text-white">
-    <h2>Gallery</h2>
-    <p>This is the gallery section.</p>
+    <h2>Photo Gallery</h2>
+    <p> Explore beautiful moments, religious celebrations,
+        festivals and memorable events of our temple.</p>
   </div>
 </section>
 
-<div class="container py-5">
-  <div class="row">
-    <div class="col-12">
-      <div class="gallery-container">
-        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-3">
-          @for (photo of photos; track photo.id) {
-            <div class="col">
-              <div class="gallery-tile">
-                <img
-                  [src]="photo.imageUrl"
-                  [alt]="photo.title"
-                  class="img-fluid w-100"
-                />
-              </div>
-            </div>
-          }
+<div class="container-fluid">
+    <section class="gallery-section">
+        <!-- Category Filters -->
+        <nav class="filter-container" aria-label="Gallery categories">
+            @for (category of categories; track category) {
+                <button
+                        type="button"
+                        class="filter-btn"
+                        [class.active]="selectedCategory() === category"
+                        [attr.aria-pressed]="selectedCategory() === category"
+                        (click)="selectCategory(category)">
+                    {{ category }}
+                </button>
+            }
+
+        </nav>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            @for (image of filteredImages(); track image.id) {
+                <article class="gallery-card">
+                    <button
+                            type="button"
+                            class="image-button"
+                            [attr.aria-label]="'View ' + image.title"
+                            (click)="openImage(image)">
+
+                        <div class="image-wrapper">
+                            <img
+                                    [src]="image.imageUrl"
+                                    [alt]="image.title"
+                                    loading="lazy">
+
+                            <div class="image-overlay">
+                                <span class="zoom-icon">+</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+                    <div class="gallery-info text-white">
+                      <span class="category-label">
+                        {{ image.category }}
+                      </span>
+                        <h5>{{ image.title }}</h5>
+                    </div>
+
+                </article>
+
+            } @empty {
+
+                <div class="empty-state">
+                    <h3>No Images Found</h3>
+                    <p>Images will be added soon.</p>
+                </div>
+
+            }
+
         </div>
-      </div>
-    </div>
-  </div>
+
+        <!-- Image Popup -->
+        @if (selectedImage(); as image) {
+
+            <div
+                    class="lightbox"
+                    role="dialog"
+                    aria-modal="true"
+                    [attr.aria-label]="image.title"
+                    (click)="closeImage()">
+
+                <!-- Close -->
+                <button
+                        type="button"
+                        class="close-btn"
+                        aria-label="Close image"
+                        (click)="closeImage(); $event.stopPropagation()">
+
+                    &times;
+
+                </button>
+
+                <!-- Previous -->
+                <button
+                        type="button"
+                        class="nav-btn prev-btn"
+                        aria-label="Previous image"
+                        (click)="previousImage(); $event.stopPropagation()">
+
+                    &#10094;
+
+                </button>
+
+                <!-- Image Content -->
+                <div
+                        class="lightbox-content"
+                        (click)="$event.stopPropagation()">
+
+                    <img
+                            [src]="image.imageUrl"
+                            [alt]="image.title">
+
+                    <div class="lightbox-caption">
+
+                        <span>{{ image.category }}</span>
+
+                        <h2>{{ image.title }}</h2>
+
+                        <p>{{ image.description }}</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Next -->
+                <button
+                        type="button"
+                        class="nav-btn next-btn"
+                        aria-label="Next image"
+                        (click)="nextImage(); $event.stopPropagation()">
+
+                    &#10095;
+
+                </button>
+
+            </div>
+
+        }
+
+    </section>
 </div>

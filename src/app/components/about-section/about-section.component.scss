@@ -34,22 +34,7 @@
     }
   }
 
-  .eyebrow-line {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    color: $saffron-primary;
-    font-weight: 700;
-    font-size: 0.78rem;
-    letter-spacing: 0.8px;
 
-    &::after {
-      content: "";
-      width: 90px;
-      height: 1.5px;
-      background-color: $gold-border;
-    }
-  }
 
   .about-heading {
     color: $maroon-primary;
